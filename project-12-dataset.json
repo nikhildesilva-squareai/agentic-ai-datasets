@@ -1,0 +1,1623 @@
+[
+  {
+    "example_id": "multimodal_000",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 0",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 46.4,
+    "alignment_score": 0.734,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.761,
+    "temporal_sync": 0.699,
+    "cross_modal_coherence": 0.911
+  },
+  {
+    "example_id": "multimodal_001",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 1",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 53.2,
+    "alignment_score": 0.807,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.782,
+    "temporal_sync": 0.468,
+    "cross_modal_coherence": 0.852
+  },
+  {
+    "example_id": "multimodal_002",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 2",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 16.3,
+    "alignment_score": 0.342,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.346,
+    "temporal_sync": 0.933,
+    "cross_modal_coherence": 0.405
+  },
+  {
+    "example_id": "multimodal_003",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 3",
+    "image_width": 305,
+    "image_height": 797,
+    "audio_duration_seconds": 4.6,
+    "alignment_score": 0.632,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.663,
+    "temporal_sync": 0.373,
+    "cross_modal_coherence": 0.813
+  },
+  {
+    "example_id": "multimodal_004",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 4",
+    "image_width": 590,
+    "image_height": 807,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.91,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.909,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.923
+  },
+  {
+    "example_id": "multimodal_005",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 5",
+    "image_width": 827,
+    "image_height": 371,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.836,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.839,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.95
+  },
+  {
+    "example_id": "multimodal_006",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 6",
+    "image_width": 921,
+    "image_height": 451,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.812,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.832,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.937
+  },
+  {
+    "example_id": "multimodal_007",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 7",
+    "image_width": 1012,
+    "image_height": 411,
+    "audio_duration_seconds": 39.4,
+    "alignment_score": 0.812,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.777,
+    "temporal_sync": 0.648,
+    "cross_modal_coherence": 0.822
+  },
+  {
+    "example_id": "multimodal_008",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 8",
+    "image_width": 556,
+    "image_height": 262,
+    "audio_duration_seconds": 37.8,
+    "alignment_score": 0.796,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.787,
+    "temporal_sync": 0.009,
+    "cross_modal_coherence": 0.808
+  },
+  {
+    "example_id": "multimodal_009",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 946,
+    "image_height": 590,
+    "audio_duration_seconds": 32.4,
+    "alignment_score": 0.428,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.435,
+    "temporal_sync": 0.2,
+    "cross_modal_coherence": 0.89
+  },
+  {
+    "example_id": "multimodal_010",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 10",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 35.0,
+    "alignment_score": 0.872,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.845,
+    "temporal_sync": 0.148,
+    "cross_modal_coherence": 0.851
+  },
+  {
+    "example_id": "multimodal_011",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 11",
+    "image_width": 296,
+    "image_height": 386,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.243,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.244,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.965
+  },
+  {
+    "example_id": "multimodal_012",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 12",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 39.8,
+    "alignment_score": 0.923,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.895,
+    "temporal_sync": 0.163,
+    "cross_modal_coherence": 0.998
+  },
+  {
+    "example_id": "multimodal_013",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 619,
+    "image_height": 283,
+    "audio_duration_seconds": 9.1,
+    "alignment_score": 0.752,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.782,
+    "temporal_sync": 0.44,
+    "cross_modal_coherence": 0.946
+  },
+  {
+    "example_id": "multimodal_014",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 14",
+    "image_width": 1013,
+    "image_height": 469,
+    "audio_duration_seconds": 23.4,
+    "alignment_score": 0.314,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.312,
+    "temporal_sync": 0.399,
+    "cross_modal_coherence": 0.43
+  },
+  {
+    "example_id": "multimodal_015",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 15",
+    "image_width": 435,
+    "image_height": 774,
+    "audio_duration_seconds": 54.9,
+    "alignment_score": 0.73,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.746,
+    "temporal_sync": 0.122,
+    "cross_modal_coherence": 0.917
+  },
+  {
+    "example_id": "multimodal_016",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 16",
+    "image_width": 622,
+    "image_height": 1023,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.878,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.921,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.877
+  },
+  {
+    "example_id": "multimodal_017",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 624,
+    "image_height": 745,
+    "audio_duration_seconds": 16.1,
+    "alignment_score": 0.892,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.857,
+    "temporal_sync": 0.457,
+    "cross_modal_coherence": 0.804
+  },
+  {
+    "example_id": "multimodal_018",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 18",
+    "image_width": 619,
+    "image_height": 625,
+    "audio_duration_seconds": 56.8,
+    "alignment_score": 0.65,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.672,
+    "temporal_sync": 0.434,
+    "cross_modal_coherence": 0.937
+  },
+  {
+    "example_id": "multimodal_019",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 19",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 39.4,
+    "alignment_score": 0.595,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.613,
+    "temporal_sync": 0.876,
+    "cross_modal_coherence": 0.543
+  },
+  {
+    "example_id": "multimodal_020",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 20",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 3.7,
+    "alignment_score": 0.915,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.947,
+    "temporal_sync": 0.177,
+    "cross_modal_coherence": 0.825
+  },
+  {
+    "example_id": "multimodal_021",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 295,
+    "image_height": 318,
+    "audio_duration_seconds": 36.2,
+    "alignment_score": 0.207,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.201,
+    "temporal_sync": 0.74,
+    "cross_modal_coherence": 0.425
+  },
+  {
+    "example_id": "multimodal_022",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 22",
+    "image_width": 434,
+    "image_height": 787,
+    "audio_duration_seconds": 58.0,
+    "alignment_score": 0.801,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.82,
+    "temporal_sync": 0.81,
+    "cross_modal_coherence": 0.772
+  },
+  {
+    "example_id": "multimodal_023",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 23",
+    "image_width": 464,
+    "image_height": 569,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.707,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.7,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.772
+  },
+  {
+    "example_id": "multimodal_024",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 24",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 2.5,
+    "alignment_score": 0.707,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.674,
+    "temporal_sync": 0.471,
+    "cross_modal_coherence": 0.904
+  },
+  {
+    "example_id": "multimodal_025",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 642,
+    "image_height": 868,
+    "audio_duration_seconds": 43.6,
+    "alignment_score": 0.711,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.688,
+    "temporal_sync": 0.1,
+    "cross_modal_coherence": 0.765
+  },
+  {
+    "example_id": "multimodal_026",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 371,
+    "image_height": 743,
+    "audio_duration_seconds": 28.4,
+    "alignment_score": 0.347,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.344,
+    "temporal_sync": 0.898,
+    "cross_modal_coherence": 0.615
+  },
+  {
+    "example_id": "multimodal_027",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 27",
+    "image_width": 519,
+    "image_height": 387,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.514,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.505,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.753
+  },
+  {
+    "example_id": "multimodal_028",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 28",
+    "image_width": 840,
+    "image_height": 456,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.612,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.589,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.782
+  },
+  {
+    "example_id": "multimodal_029",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 353,
+    "image_height": 990,
+    "audio_duration_seconds": 24.8,
+    "alignment_score": 0.379,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.394,
+    "temporal_sync": 0.105,
+    "cross_modal_coherence": 0.49
+  },
+  {
+    "example_id": "multimodal_030",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 983,
+    "image_height": 729,
+    "audio_duration_seconds": 40.4,
+    "alignment_score": 0.772,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.774,
+    "temporal_sync": 0.577,
+    "cross_modal_coherence": 0.964
+  },
+  {
+    "example_id": "multimodal_031",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 404,
+    "image_height": 849,
+    "audio_duration_seconds": 44.4,
+    "alignment_score": 0.481,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.498,
+    "temporal_sync": 0.748,
+    "cross_modal_coherence": 0.886
+  },
+  {
+    "example_id": "multimodal_032",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 32",
+    "image_width": 270,
+    "image_height": 402,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.935,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.948,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.974
+  },
+  {
+    "example_id": "multimodal_033",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 841,
+    "image_height": 748,
+    "audio_duration_seconds": 29.5,
+    "alignment_score": 0.167,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.164,
+    "temporal_sync": 0.629,
+    "cross_modal_coherence": 0.844
+  },
+  {
+    "example_id": "multimodal_034",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 34",
+    "image_width": 892,
+    "image_height": 525,
+    "audio_duration_seconds": 33.2,
+    "alignment_score": 0.425,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.409,
+    "temporal_sync": 0.279,
+    "cross_modal_coherence": 0.857
+  },
+  {
+    "example_id": "multimodal_035",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 35",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 16.1,
+    "alignment_score": 0.662,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.682,
+    "temporal_sync": 0.487,
+    "cross_modal_coherence": 0.818
+  },
+  {
+    "example_id": "multimodal_036",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 36",
+    "image_width": 787,
+    "image_height": 525,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.782,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.748,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.812
+  },
+  {
+    "example_id": "multimodal_037",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 37",
+    "image_width": 488,
+    "image_height": 724,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.73,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.754,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.698
+  },
+  {
+    "example_id": "multimodal_038",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 38",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 27.7,
+    "alignment_score": 0.174,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.175,
+    "temporal_sync": 0.94,
+    "cross_modal_coherence": 0.972
+  },
+  {
+    "example_id": "multimodal_039",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 779,
+    "image_height": 455,
+    "audio_duration_seconds": 9.4,
+    "alignment_score": 0.679,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.691,
+    "temporal_sync": 0.776,
+    "cross_modal_coherence": 0.688
+  },
+  {
+    "example_id": "multimodal_040",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 40",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 34.2,
+    "alignment_score": 0.887,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.89,
+    "temporal_sync": 0.047,
+    "cross_modal_coherence": 0.906
+  },
+  {
+    "example_id": "multimodal_041",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 426,
+    "image_height": 639,
+    "audio_duration_seconds": 10.4,
+    "alignment_score": 0.939,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.956,
+    "temporal_sync": 0.635,
+    "cross_modal_coherence": 0.978
+  },
+  {
+    "example_id": "multimodal_042",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 411,
+    "image_height": 809,
+    "audio_duration_seconds": 56.6,
+    "alignment_score": 0.88,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.89,
+    "temporal_sync": 0.858,
+    "cross_modal_coherence": 0.85
+  },
+  {
+    "example_id": "multimodal_043",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 43",
+    "image_width": 687,
+    "image_height": 743,
+    "audio_duration_seconds": 28.6,
+    "alignment_score": 0.665,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.641,
+    "temporal_sync": 0.938,
+    "cross_modal_coherence": 0.599
+  },
+  {
+    "example_id": "multimodal_044",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 44",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 13.3,
+    "alignment_score": 0.86,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.88,
+    "temporal_sync": 0.594,
+    "cross_modal_coherence": 0.789
+  },
+  {
+    "example_id": "multimodal_045",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 45",
+    "image_width": 420,
+    "image_height": 504,
+    "audio_duration_seconds": 24.1,
+    "alignment_score": 0.21,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.203,
+    "temporal_sync": 0.419,
+    "cross_modal_coherence": 0.669
+  },
+  {
+    "example_id": "multimodal_046",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 538,
+    "image_height": 399,
+    "audio_duration_seconds": 53.7,
+    "alignment_score": 0.717,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.69,
+    "temporal_sync": 0.74,
+    "cross_modal_coherence": 0.98
+  },
+  {
+    "example_id": "multimodal_047",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 538,
+    "image_height": 591,
+    "audio_duration_seconds": 1.6,
+    "alignment_score": 0.4,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.385,
+    "temporal_sync": 0.311,
+    "cross_modal_coherence": 0.426
+  },
+  {
+    "example_id": "multimodal_048",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 48",
+    "image_width": 383,
+    "image_height": 810,
+    "audio_duration_seconds": 44.8,
+    "alignment_score": 0.503,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.501,
+    "temporal_sync": 0.07,
+    "cross_modal_coherence": 0.989
+  },
+  {
+    "example_id": "multimodal_049",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 49",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 3.4,
+    "alignment_score": 0.928,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.959,
+    "temporal_sync": 0.255,
+    "cross_modal_coherence": 0.939
+  },
+  {
+    "example_id": "multimodal_050",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 50",
+    "image_width": 964,
+    "image_height": 754,
+    "audio_duration_seconds": 45.7,
+    "alignment_score": 0.91,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.885,
+    "temporal_sync": 0.103,
+    "cross_modal_coherence": 1.0
+  },
+  {
+    "example_id": "multimodal_051",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 51",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 30.2,
+    "alignment_score": 0.647,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.66,
+    "temporal_sync": 0.432,
+    "cross_modal_coherence": 0.606
+  },
+  {
+    "example_id": "multimodal_052",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 52",
+    "image_width": 997,
+    "image_height": 1006,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.767,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.75,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.768
+  },
+  {
+    "example_id": "multimodal_053",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 53",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 59.0,
+    "alignment_score": 0.643,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.616,
+    "temporal_sync": 0.101,
+    "cross_modal_coherence": 0.918
+  },
+  {
+    "example_id": "multimodal_054",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 700,
+    "image_height": 937,
+    "audio_duration_seconds": 16.7,
+    "alignment_score": 0.753,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.79,
+    "temporal_sync": 0.826,
+    "cross_modal_coherence": 0.835
+  },
+  {
+    "example_id": "multimodal_055",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 55",
+    "image_width": 939,
+    "image_height": 647,
+    "audio_duration_seconds": 3.5,
+    "alignment_score": 0.909,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.873,
+    "temporal_sync": 0.838,
+    "cross_modal_coherence": 0.935
+  },
+  {
+    "example_id": "multimodal_056",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 56",
+    "image_width": 500,
+    "image_height": 625,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.728,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.734,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.9
+  },
+  {
+    "example_id": "multimodal_057",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 57",
+    "image_width": 296,
+    "image_height": 611,
+    "audio_duration_seconds": 39.2,
+    "alignment_score": 0.872,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.867,
+    "temporal_sync": 0.461,
+    "cross_modal_coherence": 0.971
+  },
+  {
+    "example_id": "multimodal_058",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 58",
+    "image_width": 899,
+    "image_height": 1018,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.895,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.92,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.936
+  },
+  {
+    "example_id": "multimodal_059",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 59",
+    "image_width": 901,
+    "image_height": 592,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.413,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.396,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.95
+  },
+  {
+    "example_id": "multimodal_060",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 60",
+    "image_width": 515,
+    "image_height": 623,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.904,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.933,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.878
+  },
+  {
+    "example_id": "multimodal_061",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 588,
+    "image_height": 725,
+    "audio_duration_seconds": 42.2,
+    "alignment_score": 0.624,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.632,
+    "temporal_sync": 0.769,
+    "cross_modal_coherence": 0.632
+  },
+  {
+    "example_id": "multimodal_062",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 62",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 47.1,
+    "alignment_score": 0.881,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.852,
+    "temporal_sync": 0.5,
+    "cross_modal_coherence": 0.811
+  },
+  {
+    "example_id": "multimodal_063",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 63",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 50.3,
+    "alignment_score": 0.878,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.854,
+    "temporal_sync": 0.829,
+    "cross_modal_coherence": 0.811
+  },
+  {
+    "example_id": "multimodal_064",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 64",
+    "image_width": 765,
+    "image_height": 910,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.775,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.751,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.813
+  },
+  {
+    "example_id": "multimodal_065",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 65",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 20.9,
+    "alignment_score": 0.817,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.812,
+    "temporal_sync": 0.361,
+    "cross_modal_coherence": 0.777
+  },
+  {
+    "example_id": "multimodal_066",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 851,
+    "image_height": 573,
+    "audio_duration_seconds": 54.6,
+    "alignment_score": 0.389,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.397,
+    "temporal_sync": 0.56,
+    "cross_modal_coherence": 0.842
+  },
+  {
+    "example_id": "multimodal_067",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 459,
+    "image_height": 351,
+    "audio_duration_seconds": 6.3,
+    "alignment_score": 0.593,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.599,
+    "temporal_sync": 0.877,
+    "cross_modal_coherence": 0.722
+  },
+  {
+    "example_id": "multimodal_068",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 68",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 21.9,
+    "alignment_score": 0.172,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.166,
+    "temporal_sync": 0.385,
+    "cross_modal_coherence": 0.869
+  },
+  {
+    "example_id": "multimodal_069",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 69",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 20.1,
+    "alignment_score": 0.933,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.907,
+    "temporal_sync": 0.826,
+    "cross_modal_coherence": 0.879
+  },
+  {
+    "example_id": "multimodal_070",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 762,
+    "image_height": 485,
+    "audio_duration_seconds": 50.2,
+    "alignment_score": 0.766,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.803,
+    "temporal_sync": 0.245,
+    "cross_modal_coherence": 0.76
+  },
+  {
+    "example_id": "multimodal_071",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 277,
+    "image_height": 882,
+    "audio_duration_seconds": 29.5,
+    "alignment_score": 0.16,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.159,
+    "temporal_sync": 0.556,
+    "cross_modal_coherence": 0.999
+  },
+  {
+    "example_id": "multimodal_072",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 850,
+    "image_height": 665,
+    "audio_duration_seconds": 38.0,
+    "alignment_score": 0.647,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.672,
+    "temporal_sync": 0.979,
+    "cross_modal_coherence": 0.894
+  },
+  {
+    "example_id": "multimodal_073",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 73",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 22.8,
+    "alignment_score": 0.763,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.794,
+    "temporal_sync": 0.937,
+    "cross_modal_coherence": 0.787
+  },
+  {
+    "example_id": "multimodal_074",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 74",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 20.0,
+    "alignment_score": 0.267,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.276,
+    "temporal_sync": 0.702,
+    "cross_modal_coherence": 0.845
+  },
+  {
+    "example_id": "multimodal_075",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 775,
+    "image_height": 981,
+    "audio_duration_seconds": 29.1,
+    "alignment_score": 0.328,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.322,
+    "temporal_sync": 0.807,
+    "cross_modal_coherence": 0.721
+  },
+  {
+    "example_id": "multimodal_076",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 76",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 33.7,
+    "alignment_score": 0.855,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.896,
+    "temporal_sync": 0.465,
+    "cross_modal_coherence": 0.902
+  },
+  {
+    "example_id": "multimodal_077",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 77",
+    "image_width": 861,
+    "image_height": 702,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.503,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.481,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.998
+  },
+  {
+    "example_id": "multimodal_078",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 78",
+    "image_width": 314,
+    "image_height": 611,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.834,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.832,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.927
+  },
+  {
+    "example_id": "multimodal_079",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 79",
+    "image_width": 992,
+    "image_height": 538,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.716,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.721,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.981
+  },
+  {
+    "example_id": "multimodal_080",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 80",
+    "image_width": 977,
+    "image_height": 392,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.818,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.858,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.793
+  },
+  {
+    "example_id": "multimodal_081",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 81",
+    "image_width": 567,
+    "image_height": 594,
+    "audio_duration_seconds": 14.7,
+    "alignment_score": 0.594,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.612,
+    "temporal_sync": 0.508,
+    "cross_modal_coherence": 0.724
+  },
+  {
+    "example_id": "multimodal_082",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 82",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 4.1,
+    "alignment_score": 0.933,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.957,
+    "temporal_sync": 0.587,
+    "cross_modal_coherence": 0.964
+  },
+  {
+    "example_id": "multimodal_083",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 83",
+    "image_width": 1003,
+    "image_height": 421,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.827,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.846,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.808
+  },
+  {
+    "example_id": "multimodal_084",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 762,
+    "image_height": 1002,
+    "audio_duration_seconds": 8.1,
+    "alignment_score": 0.707,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.678,
+    "temporal_sync": 0.946,
+    "cross_modal_coherence": 0.845
+  },
+  {
+    "example_id": "multimodal_085",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 85",
+    "image_width": 741,
+    "image_height": 397,
+    "audio_duration_seconds": 51.0,
+    "alignment_score": 0.792,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.767,
+    "temporal_sync": 0.311,
+    "cross_modal_coherence": 0.764
+  },
+  {
+    "example_id": "multimodal_086",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 86",
+    "image_width": 444,
+    "image_height": 522,
+    "audio_duration_seconds": 24.7,
+    "alignment_score": 0.82,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.798,
+    "temporal_sync": 0.986,
+    "cross_modal_coherence": 0.904
+  },
+  {
+    "example_id": "multimodal_087",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 87",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 16.2,
+    "alignment_score": 0.383,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.398,
+    "temporal_sync": 0.061,
+    "cross_modal_coherence": 0.71
+  },
+  {
+    "example_id": "multimodal_088",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 88",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 59.1,
+    "alignment_score": 0.08,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.076,
+    "temporal_sync": 0.327,
+    "cross_modal_coherence": 0.356
+  },
+  {
+    "example_id": "multimodal_089",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 89",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 12.1,
+    "alignment_score": 0.929,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.94,
+    "temporal_sync": 0.182,
+    "cross_modal_coherence": 0.872
+  },
+  {
+    "example_id": "multimodal_090",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 90",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 10.1,
+    "alignment_score": 0.264,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.261,
+    "temporal_sync": 0.177,
+    "cross_modal_coherence": 0.574
+  },
+  {
+    "example_id": "multimodal_091",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 711,
+    "image_height": 287,
+    "audio_duration_seconds": 37.7,
+    "alignment_score": 0.895,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.934,
+    "temporal_sync": 0.888,
+    "cross_modal_coherence": 0.96
+  },
+  {
+    "example_id": "multimodal_092",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 92",
+    "image_width": 554,
+    "image_height": 366,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.775,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.763,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.752
+  },
+  {
+    "example_id": "multimodal_093",
+    "modality_types": [
+      "image",
+      "audio"
+    ],
+    "text_content": null,
+    "image_width": 873,
+    "image_height": 414,
+    "audio_duration_seconds": 59.8,
+    "alignment_score": 0.819,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.853,
+    "temporal_sync": 0.938,
+    "cross_modal_coherence": 0.981
+  },
+  {
+    "example_id": "multimodal_094",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 94",
+    "image_width": 940,
+    "image_height": 823,
+    "audio_duration_seconds": 4.9,
+    "alignment_score": 0.927,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.903,
+    "temporal_sync": 0.141,
+    "cross_modal_coherence": 0.993
+  },
+  {
+    "example_id": "multimodal_095",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 95",
+    "image_width": 622,
+    "image_height": 316,
+    "audio_duration_seconds": 55.1,
+    "alignment_score": 0.189,
+    "alignment_quality": "severe_misalignment",
+    "semantic_consistency": 0.197,
+    "temporal_sync": 0.811,
+    "cross_modal_coherence": 0.925
+  },
+  {
+    "example_id": "multimodal_096",
+    "modality_types": [
+      "text",
+      "image"
+    ],
+    "text_content": "Sample text content for example 96",
+    "image_width": 926,
+    "image_height": 584,
+    "audio_duration_seconds": null,
+    "alignment_score": 0.722,
+    "alignment_quality": "good",
+    "semantic_consistency": 0.752,
+    "temporal_sync": null,
+    "cross_modal_coherence": 0.847
+  },
+  {
+    "example_id": "multimodal_097",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 97",
+    "image_width": 545,
+    "image_height": 584,
+    "audio_duration_seconds": 9.0,
+    "alignment_score": 0.854,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.877,
+    "temporal_sync": 0.293,
+    "cross_modal_coherence": 0.914
+  },
+  {
+    "example_id": "multimodal_098",
+    "modality_types": [
+      "text",
+      "image",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 98",
+    "image_width": 280,
+    "image_height": 759,
+    "audio_duration_seconds": 7.2,
+    "alignment_score": 0.379,
+    "alignment_quality": "moderate",
+    "semantic_consistency": 0.381,
+    "temporal_sync": 0.61,
+    "cross_modal_coherence": 0.543
+  },
+  {
+    "example_id": "multimodal_099",
+    "modality_types": [
+      "text",
+      "audio"
+    ],
+    "text_content": "Sample text content for example 99",
+    "image_width": null,
+    "image_height": null,
+    "audio_duration_seconds": 32.1,
+    "alignment_score": 0.868,
+    "alignment_quality": "perfect",
+    "semantic_consistency": 0.828,
+    "temporal_sync": 0.947,
+    "cross_modal_coherence": 0.848
+  }
+]

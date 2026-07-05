@@ -1,0 +1,7090 @@
+[
+  {
+    "problem_id": "csp_000",
+    "num_variables": 3,
+    "num_constraints": 4,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 4,
+    "difficulty": "easy",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_001",
+    "num_variables": 6,
+    "num_constraints": 3,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 10,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_002",
+    "num_variables": 8,
+    "num_constraints": 9,
+    "domain_size": 2,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x6"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x7",
+          "x5"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x5"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x4",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x7",
+          "x6"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x5"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x6",
+          "x4"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_003",
+    "num_variables": 7,
+    "num_constraints": 7,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 11,
+    "difficulty": "medium",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x6"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x6",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x3"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_004",
+    "num_variables": 6,
+    "num_constraints": 6,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 9,
+    "difficulty": "easy",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x5",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_005",
+    "num_variables": 7,
+    "num_constraints": 2,
+    "domain_size": 4,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x3"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x6",
+          "x4"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_006",
+    "num_variables": 4,
+    "num_constraints": 5,
+    "domain_size": 3,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "medium",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_007",
+    "num_variables": 8,
+    "num_constraints": 2,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 2,
+    "difficulty": "easy",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x6",
+          "x3"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x6"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_008",
+    "num_variables": 6,
+    "num_constraints": 5,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 11,
+    "difficulty": "hard",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x3"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_009",
+    "num_variables": 7,
+    "num_constraints": 2,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 4,
+    "difficulty": "easy",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_010",
+    "num_variables": 8,
+    "num_constraints": 10,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 3,
+    "difficulty": "easy",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x5",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x6",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x7"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_011",
+    "num_variables": 7,
+    "num_constraints": 6,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 6,
+    "difficulty": "easy",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x5"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_012",
+    "num_variables": 7,
+    "num_constraints": 9,
+    "domain_size": 4,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "easy",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x5",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x6"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_013",
+    "num_variables": 8,
+    "num_constraints": 3,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 9,
+    "difficulty": "medium",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x6"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x7",
+          "x3"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_014",
+    "num_variables": 6,
+    "num_constraints": 4,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 4,
+    "difficulty": "easy",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x5",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x5",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x4"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_015",
+    "num_variables": 5,
+    "num_constraints": 2,
+    "domain_size": 2,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "hard",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_016",
+    "num_variables": 7,
+    "num_constraints": 5,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 7,
+    "difficulty": "easy",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x5",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x5",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x5",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_017",
+    "num_variables": 3,
+    "num_constraints": 4,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 4,
+    "difficulty": "medium",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_018",
+    "num_variables": 5,
+    "num_constraints": 2,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 11,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x4"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_019",
+    "num_variables": 8,
+    "num_constraints": 8,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 7,
+    "difficulty": "easy",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x7",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x5",
+          "x7"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x6",
+          "x7"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x7",
+          "x7"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x4"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x7",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x7",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x3"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_020",
+    "num_variables": 5,
+    "num_constraints": 6,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 3,
+    "difficulty": "easy",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_021",
+    "num_variables": 6,
+    "num_constraints": 6,
+    "domain_size": 3,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x5",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x3"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x4",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x4"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x5",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x3"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_022",
+    "num_variables": 6,
+    "num_constraints": 3,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 5,
+    "difficulty": "medium",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x5"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_023",
+    "num_variables": 3,
+    "num_constraints": 2,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 4,
+    "difficulty": "easy",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_024",
+    "num_variables": 5,
+    "num_constraints": 3,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 3,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x4",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x4",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_025",
+    "num_variables": 6,
+    "num_constraints": 7,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 2,
+    "difficulty": "hard",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x5",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x3"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x4"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x4"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x5",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_026",
+    "num_variables": 3,
+    "num_constraints": 4,
+    "domain_size": 5,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "easy",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_027",
+    "num_variables": 7,
+    "num_constraints": 5,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 4,
+    "difficulty": "hard",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x5"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_028",
+    "num_variables": 5,
+    "num_constraints": 7,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 5,
+    "difficulty": "medium",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x4"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x4",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_029",
+    "num_variables": 3,
+    "num_constraints": 4,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 11,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_030",
+    "num_variables": 8,
+    "num_constraints": 2,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 3,
+    "difficulty": "hard",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x6",
+          "x4"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_031",
+    "num_variables": 4,
+    "num_constraints": 3,
+    "domain_size": 4,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "hard",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_032",
+    "num_variables": 8,
+    "num_constraints": 9,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 11,
+    "difficulty": "easy",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x4"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x7"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x7",
+          "x4"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x6",
+          "x4"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x7",
+          "x7"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x6"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x5",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x4"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_033",
+    "num_variables": 4,
+    "num_constraints": 5,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 5,
+    "difficulty": "easy",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_034",
+    "num_variables": 3,
+    "num_constraints": 5,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 11,
+    "difficulty": "hard",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_035",
+    "num_variables": 8,
+    "num_constraints": 5,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 5,
+    "difficulty": "hard",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x7",
+          "x7"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x7",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x4",
+          "x6"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_036",
+    "num_variables": 7,
+    "num_constraints": 6,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 5,
+    "difficulty": "hard",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x6"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x5",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x5"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x5"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_037",
+    "num_variables": 8,
+    "num_constraints": 4,
+    "domain_size": 5,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "easy",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x5"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x6",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x6",
+          "x5"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_038",
+    "num_variables": 6,
+    "num_constraints": 8,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 10,
+    "difficulty": "easy",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x5"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x5"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x4",
+          "x3"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_039",
+    "num_variables": 4,
+    "num_constraints": 5,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 4,
+    "difficulty": "medium",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x3"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_040",
+    "num_variables": 3,
+    "num_constraints": 3,
+    "domain_size": 5,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "hard",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_041",
+    "num_variables": 5,
+    "num_constraints": 3,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 4,
+    "difficulty": "hard",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_042",
+    "num_variables": 4,
+    "num_constraints": 6,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 9,
+    "difficulty": "hard",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_043",
+    "num_variables": 5,
+    "num_constraints": 2,
+    "domain_size": 3,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_044",
+    "num_variables": 6,
+    "num_constraints": 2,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 4,
+    "difficulty": "hard",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_045",
+    "num_variables": 5,
+    "num_constraints": 3,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 8,
+    "difficulty": "easy",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_046",
+    "num_variables": 5,
+    "num_constraints": 3,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 10,
+    "difficulty": "easy",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_047",
+    "num_variables": 3,
+    "num_constraints": 3,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 6,
+    "difficulty": "easy",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_048",
+    "num_variables": 5,
+    "num_constraints": 6,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 8,
+    "difficulty": "hard",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x4"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_049",
+    "num_variables": 5,
+    "num_constraints": 5,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 8,
+    "difficulty": "hard",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x3"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_050",
+    "num_variables": 3,
+    "num_constraints": 2,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 2,
+    "difficulty": "hard",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_051",
+    "num_variables": 8,
+    "num_constraints": 8,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 5,
+    "difficulty": "hard",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x5",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x6"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x4"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x5"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x6",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_052",
+    "num_variables": 4,
+    "num_constraints": 5,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 8,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_053",
+    "num_variables": 3,
+    "num_constraints": 4,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 9,
+    "difficulty": "hard",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_054",
+    "num_variables": 6,
+    "num_constraints": 3,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 7,
+    "difficulty": "hard",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x5"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_055",
+    "num_variables": 5,
+    "num_constraints": 2,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 1,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_056",
+    "num_variables": 5,
+    "num_constraints": 7,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 4,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x4"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_057",
+    "num_variables": 8,
+    "num_constraints": 7,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 8,
+    "difficulty": "easy",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x6"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x7"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x5"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x7",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x7",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_058",
+    "num_variables": 5,
+    "num_constraints": 7,
+    "domain_size": 2,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "hard",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x4"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_059",
+    "num_variables": 8,
+    "num_constraints": 4,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 2,
+    "difficulty": "hard",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x5",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x6"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x5",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_060",
+    "num_variables": 5,
+    "num_constraints": 5,
+    "domain_size": 3,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "easy",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x4",
+          "x3"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_061",
+    "num_variables": 8,
+    "num_constraints": 5,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 10,
+    "difficulty": "medium",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x6"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x6",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x7",
+          "x5"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_062",
+    "num_variables": 4,
+    "num_constraints": 4,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 9,
+    "difficulty": "easy",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_063",
+    "num_variables": 8,
+    "num_constraints": 7,
+    "domain_size": 3,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "easy",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x6",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x7",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x7",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_064",
+    "num_variables": 3,
+    "num_constraints": 4,
+    "domain_size": 3,
+    "solvable": true,
+    "solution_count": 10,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_065",
+    "num_variables": 3,
+    "num_constraints": 4,
+    "domain_size": 2,
+    "solvable": true,
+    "solution_count": 6,
+    "difficulty": "easy",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_066",
+    "num_variables": 3,
+    "num_constraints": 5,
+    "domain_size": 2,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_067",
+    "num_variables": 5,
+    "num_constraints": 5,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 12,
+    "difficulty": "medium",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x2"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_068",
+    "num_variables": 5,
+    "num_constraints": 5,
+    "domain_size": 5,
+    "solvable": true,
+    "solution_count": 3,
+    "difficulty": "hard",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x4",
+          "x3"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_069",
+    "num_variables": 8,
+    "num_constraints": 7,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 7,
+    "difficulty": "hard",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x5",
+          "x4"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x7"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x6",
+          "x1"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x7"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x4",
+          "x7"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_070",
+    "num_variables": 6,
+    "num_constraints": 3,
+    "domain_size": 5,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "easy",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x5",
+          "x5"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x2"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_071",
+    "num_variables": 4,
+    "num_constraints": 3,
+    "domain_size": 5,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "easy",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x3"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x0",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_072",
+    "num_variables": 8,
+    "num_constraints": 3,
+    "domain_size": 5,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "medium",
+    "problem_type": "sat",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "inequality",
+        "variables": [
+          "x2",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x5"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x4",
+          "x1"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_073",
+    "num_variables": 8,
+    "num_constraints": 10,
+    "domain_size": 4,
+    "solvable": true,
+    "solution_count": 3,
+    "difficulty": "hard",
+    "problem_type": "scheduling",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2
+        ]
+      },
+      {
+        "name": "x4",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x5",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x6",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x7",
+        "domain": [
+          0,
+          1
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x4",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x6",
+          "x0"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x4",
+          "x4"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x6"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x7",
+          "x1"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x0",
+          "x2"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x6",
+          "x7"
+        ]
+      },
+      {
+        "type": "inequality",
+        "variables": [
+          "x3",
+          "x5"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x2",
+          "x5"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x5",
+          "x5"
+        ]
+      }
+    ]
+  },
+  {
+    "problem_id": "csp_074",
+    "num_variables": 4,
+    "num_constraints": 4,
+    "domain_size": 2,
+    "solvable": false,
+    "solution_count": 0,
+    "difficulty": "medium",
+    "problem_type": "graph_coloring",
+    "variables": [
+      {
+        "name": "x0",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      },
+      {
+        "name": "x1",
+        "domain": [
+          0,
+          1
+        ]
+      },
+      {
+        "name": "x2",
+        "domain": [
+          0,
+          1,
+          2,
+          3
+        ]
+      },
+      {
+        "name": "x3",
+        "domain": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ]
+      }
+    ],
+    "constraints": [
+      {
+        "type": "all_different",
+        "variables": [
+          "x1",
+          "x0"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x3"
+        ]
+      },
+      {
+        "type": "sum_constraint",
+        "variables": [
+          "x3",
+          "x1"
+        ]
+      },
+      {
+        "type": "all_different",
+        "variables": [
+          "x2",
+          "x2"
+        ]
+      }
+    ]
+  }
+]

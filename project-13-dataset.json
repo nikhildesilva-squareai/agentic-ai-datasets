@@ -1,0 +1,3499 @@
+[
+  {
+    "submission_id": "submission_000",
+    "language": "c",
+    "lines_of_code": 342,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.72,
+    "reviewer_confidence": 0.86,
+    "time_to_review_minutes": 99
+  },
+  {
+    "submission_id": "submission_001",
+    "language": "python",
+    "lines_of_code": 74,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.97,
+    "reviewer_confidence": 0.78,
+    "time_to_review_minutes": 50
+  },
+  {
+    "submission_id": "submission_002",
+    "language": "c",
+    "lines_of_code": 159,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials",
+      "path_traversal",
+      "command_injection",
+      "sql_injection"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.8677068230991821
+    },
+    "code_quality_score": 0.44,
+    "reviewer_confidence": 0.72,
+    "time_to_review_minutes": 31
+  },
+  {
+    "submission_id": "submission_003",
+    "language": "c",
+    "lines_of_code": 57,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.43,
+    "reviewer_confidence": 0.78,
+    "time_to_review_minutes": 120
+  },
+  {
+    "submission_id": "submission_004",
+    "language": "python",
+    "lines_of_code": 52,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.93,
+    "reviewer_confidence": 0.87,
+    "time_to_review_minutes": 111
+  },
+  {
+    "submission_id": "submission_005",
+    "language": "java",
+    "lines_of_code": 249,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.89,
+    "reviewer_confidence": 0.77,
+    "time_to_review_minutes": 112
+  },
+  {
+    "submission_id": "submission_006",
+    "language": "cpp",
+    "lines_of_code": 392,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "xss",
+      "path_traversal"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.55,
+    "reviewer_confidence": 0.95,
+    "time_to_review_minutes": 92
+  },
+  {
+    "submission_id": "submission_007",
+    "language": "c",
+    "lines_of_code": 370,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.58,
+    "reviewer_confidence": 0.96,
+    "time_to_review_minutes": 88
+  },
+  {
+    "submission_id": "submission_008",
+    "language": "java",
+    "lines_of_code": 471,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "weak_crypto"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.64,
+    "reviewer_confidence": 0.74,
+    "time_to_review_minutes": 120
+  },
+  {
+    "submission_id": "submission_009",
+    "language": "javascript",
+    "lines_of_code": 299,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.55,
+    "reviewer_confidence": 0.65,
+    "time_to_review_minutes": 93
+  },
+  {
+    "submission_id": "submission_010",
+    "language": "cpp",
+    "lines_of_code": 86,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials",
+      "unsafe_deserialization",
+      "weak_crypto",
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.6476771501501287
+    },
+    "code_quality_score": 0.44,
+    "reviewer_confidence": 0.83,
+    "time_to_review_minutes": 26
+  },
+  {
+    "submission_id": "submission_011",
+    "language": "java",
+    "lines_of_code": 416,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.95,
+    "reviewer_confidence": 0.78,
+    "time_to_review_minutes": 73
+  },
+  {
+    "submission_id": "submission_012",
+    "language": "java",
+    "lines_of_code": 252,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow",
+      "weak_crypto",
+      "sql_injection"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.9900418148733721,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.52,
+    "reviewer_confidence": 0.82,
+    "time_to_review_minutes": 9
+  },
+  {
+    "submission_id": "submission_013",
+    "language": "cpp",
+    "lines_of_code": 107,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.53,
+    "reviewer_confidence": 0.92,
+    "time_to_review_minutes": 28
+  },
+  {
+    "submission_id": "submission_014",
+    "language": "python",
+    "lines_of_code": 462,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.44,
+    "reviewer_confidence": 0.79,
+    "time_to_review_minutes": 52
+  },
+  {
+    "submission_id": "submission_015",
+    "language": "cpp",
+    "lines_of_code": 276,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.75,
+    "reviewer_confidence": 0.66,
+    "time_to_review_minutes": 69
+  },
+  {
+    "submission_id": "submission_016",
+    "language": "javascript",
+    "lines_of_code": 421,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.59,
+    "reviewer_confidence": 0.84,
+    "time_to_review_minutes": 24
+  },
+  {
+    "submission_id": "submission_017",
+    "language": "java",
+    "lines_of_code": 178,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.94,
+    "reviewer_confidence": 0.77,
+    "time_to_review_minutes": 30
+  },
+  {
+    "submission_id": "submission_018",
+    "language": "python",
+    "lines_of_code": 82,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "path_traversal",
+      "command_injection"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.53,
+    "reviewer_confidence": 0.86,
+    "time_to_review_minutes": 47
+  },
+  {
+    "submission_id": "submission_019",
+    "language": "cpp",
+    "lines_of_code": 320,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow",
+      "weak_crypto",
+      "command_injection",
+      "path_traversal"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.48,
+    "reviewer_confidence": 0.97,
+    "time_to_review_minutes": 12
+  },
+  {
+    "submission_id": "submission_020",
+    "language": "python",
+    "lines_of_code": 259,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.71,
+    "reviewer_confidence": 0.66,
+    "time_to_review_minutes": 97
+  },
+  {
+    "submission_id": "submission_021",
+    "language": "javascript",
+    "lines_of_code": 214,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.62,
+    "reviewer_confidence": 0.7,
+    "time_to_review_minutes": 18
+  },
+  {
+    "submission_id": "submission_022",
+    "language": "javascript",
+    "lines_of_code": 466,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "sql_injection"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.91,
+    "reviewer_confidence": 0.9,
+    "time_to_review_minutes": 9
+  },
+  {
+    "submission_id": "submission_023",
+    "language": "c",
+    "lines_of_code": 60,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.78,
+    "reviewer_confidence": 0.95,
+    "time_to_review_minutes": 78
+  },
+  {
+    "submission_id": "submission_024",
+    "language": "cpp",
+    "lines_of_code": 363,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "command_injection",
+      "unsafe_deserialization",
+      "buffer_overflow",
+      "xss"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.85000846288375,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.68,
+    "reviewer_confidence": 0.95,
+    "time_to_review_minutes": 63
+  },
+  {
+    "submission_id": "submission_025",
+    "language": "c",
+    "lines_of_code": 164,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.49,
+    "reviewer_confidence": 0.86,
+    "time_to_review_minutes": 27
+  },
+  {
+    "submission_id": "submission_026",
+    "language": "cpp",
+    "lines_of_code": 132,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.62,
+    "reviewer_confidence": 0.66,
+    "time_to_review_minutes": 108
+  },
+  {
+    "submission_id": "submission_027",
+    "language": "java",
+    "lines_of_code": 255,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "weak_crypto",
+      "unsafe_deserialization",
+      "path_traversal",
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.8250048441292872,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.52,
+    "reviewer_confidence": 0.78,
+    "time_to_review_minutes": 118
+  },
+  {
+    "submission_id": "submission_028",
+    "language": "cpp",
+    "lines_of_code": 281,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.66,
+    "reviewer_confidence": 0.78,
+    "time_to_review_minutes": 51
+  },
+  {
+    "submission_id": "submission_029",
+    "language": "java",
+    "lines_of_code": 175,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials",
+      "unsafe_deserialization",
+      "path_traversal",
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.7705159780262454
+    },
+    "code_quality_score": 0.93,
+    "reviewer_confidence": 0.83,
+    "time_to_review_minutes": 102
+  },
+  {
+    "submission_id": "submission_030",
+    "language": "cpp",
+    "lines_of_code": 290,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "xss",
+      "command_injection",
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.8217300363523196,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.58,
+    "reviewer_confidence": 0.92,
+    "time_to_review_minutes": 104
+  },
+  {
+    "submission_id": "submission_031",
+    "language": "c",
+    "lines_of_code": 332,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "xss",
+      "hardcoded_credentials"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.8669773962126359
+    },
+    "code_quality_score": 0.95,
+    "reviewer_confidence": 0.79,
+    "time_to_review_minutes": 61
+  },
+  {
+    "submission_id": "submission_032",
+    "language": "python",
+    "lines_of_code": 247,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.73,
+    "reviewer_confidence": 0.71,
+    "time_to_review_minutes": 100
+  },
+  {
+    "submission_id": "submission_033",
+    "language": "c",
+    "lines_of_code": 378,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.64,
+    "reviewer_confidence": 0.91,
+    "time_to_review_minutes": 30
+  },
+  {
+    "submission_id": "submission_034",
+    "language": "javascript",
+    "lines_of_code": 440,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "xss",
+      "weak_crypto",
+      "unsafe_deserialization",
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.9862504936556294,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.76,
+    "reviewer_confidence": 0.9,
+    "time_to_review_minutes": 72
+  },
+  {
+    "submission_id": "submission_035",
+    "language": "python",
+    "lines_of_code": 452,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.44,
+    "reviewer_confidence": 0.66,
+    "time_to_review_minutes": 115
+  },
+  {
+    "submission_id": "submission_036",
+    "language": "python",
+    "lines_of_code": 232,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.52,
+    "reviewer_confidence": 0.7,
+    "time_to_review_minutes": 32
+  },
+  {
+    "submission_id": "submission_037",
+    "language": "java",
+    "lines_of_code": 235,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.77,
+    "reviewer_confidence": 0.75,
+    "time_to_review_minutes": 120
+  },
+  {
+    "submission_id": "submission_038",
+    "language": "cpp",
+    "lines_of_code": 410,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.5,
+    "reviewer_confidence": 0.75,
+    "time_to_review_minutes": 107
+  },
+  {
+    "submission_id": "submission_039",
+    "language": "c",
+    "lines_of_code": 110,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials",
+      "xss"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.7596915541072894
+    },
+    "code_quality_score": 0.49,
+    "reviewer_confidence": 0.83,
+    "time_to_review_minutes": 65
+  },
+  {
+    "submission_id": "submission_040",
+    "language": "java",
+    "lines_of_code": 177,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.98,
+    "reviewer_confidence": 0.87,
+    "time_to_review_minutes": 23
+  },
+  {
+    "submission_id": "submission_041",
+    "language": "cpp",
+    "lines_of_code": 500,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.7142847429353292
+    },
+    "code_quality_score": 0.68,
+    "reviewer_confidence": 0.9,
+    "time_to_review_minutes": 80
+  },
+  {
+    "submission_id": "submission_042",
+    "language": "java",
+    "lines_of_code": 349,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.74,
+    "reviewer_confidence": 0.8,
+    "time_to_review_minutes": 7
+  },
+  {
+    "submission_id": "submission_043",
+    "language": "cpp",
+    "lines_of_code": 340,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.6,
+    "reviewer_confidence": 0.76,
+    "time_to_review_minutes": 15
+  },
+  {
+    "submission_id": "submission_044",
+    "language": "java",
+    "lines_of_code": 251,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "path_traversal",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.94,
+    "reviewer_confidence": 0.69,
+    "time_to_review_minutes": 106
+  },
+  {
+    "submission_id": "submission_045",
+    "language": "javascript",
+    "lines_of_code": 214,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.57,
+    "reviewer_confidence": 0.91,
+    "time_to_review_minutes": 105
+  },
+  {
+    "submission_id": "submission_046",
+    "language": "python",
+    "lines_of_code": 136,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "sql_injection",
+      "path_traversal",
+      "weak_crypto",
+      "xss"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0.809564793522476,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.51,
+    "reviewer_confidence": 0.74,
+    "time_to_review_minutes": 71
+  },
+  {
+    "submission_id": "submission_047",
+    "language": "python",
+    "lines_of_code": 135,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.43,
+    "reviewer_confidence": 0.73,
+    "time_to_review_minutes": 44
+  },
+  {
+    "submission_id": "submission_048",
+    "language": "java",
+    "lines_of_code": 387,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "unsafe_deserialization",
+      "sql_injection",
+      "hardcoded_credentials",
+      "xss"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.83,
+    "reviewer_confidence": 0.66,
+    "time_to_review_minutes": 53
+  },
+  {
+    "submission_id": "submission_049",
+    "language": "javascript",
+    "lines_of_code": 244,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.63,
+    "reviewer_confidence": 0.88,
+    "time_to_review_minutes": 39
+  },
+  {
+    "submission_id": "submission_050",
+    "language": "cpp",
+    "lines_of_code": 227,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "weak_crypto",
+      "unsafe_deserialization",
+      "hardcoded_credentials",
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.7466491258479084
+    },
+    "code_quality_score": 0.45,
+    "reviewer_confidence": 0.8,
+    "time_to_review_minutes": 90
+  },
+  {
+    "submission_id": "submission_051",
+    "language": "python",
+    "lines_of_code": 213,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.91,
+    "reviewer_confidence": 0.95,
+    "time_to_review_minutes": 7
+  },
+  {
+    "submission_id": "submission_052",
+    "language": "javascript",
+    "lines_of_code": 104,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.54,
+    "reviewer_confidence": 0.71,
+    "time_to_review_minutes": 13
+  },
+  {
+    "submission_id": "submission_053",
+    "language": "javascript",
+    "lines_of_code": 171,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.86,
+    "reviewer_confidence": 0.94,
+    "time_to_review_minutes": 6
+  },
+  {
+    "submission_id": "submission_054",
+    "language": "python",
+    "lines_of_code": 224,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.91,
+    "reviewer_confidence": 0.85,
+    "time_to_review_minutes": 24
+  },
+  {
+    "submission_id": "submission_055",
+    "language": "c",
+    "lines_of_code": 496,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.97,
+    "reviewer_confidence": 0.86,
+    "time_to_review_minutes": 47
+  },
+  {
+    "submission_id": "submission_056",
+    "language": "python",
+    "lines_of_code": 78,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.82,
+    "reviewer_confidence": 0.72,
+    "time_to_review_minutes": 100
+  },
+  {
+    "submission_id": "submission_057",
+    "language": "python",
+    "lines_of_code": 271,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "sql_injection"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.52,
+    "reviewer_confidence": 0.89,
+    "time_to_review_minutes": 54
+  },
+  {
+    "submission_id": "submission_058",
+    "language": "java",
+    "lines_of_code": 148,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.68,
+    "reviewer_confidence": 0.72,
+    "time_to_review_minutes": 68
+  },
+  {
+    "submission_id": "submission_059",
+    "language": "c",
+    "lines_of_code": 290,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.57,
+    "reviewer_confidence": 0.87,
+    "time_to_review_minutes": 115
+  },
+  {
+    "submission_id": "submission_060",
+    "language": "python",
+    "lines_of_code": 140,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.9948380711640723,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.48,
+    "reviewer_confidence": 0.83,
+    "time_to_review_minutes": 29
+  },
+  {
+    "submission_id": "submission_061",
+    "language": "python",
+    "lines_of_code": 88,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.51,
+    "reviewer_confidence": 0.93,
+    "time_to_review_minutes": 101
+  },
+  {
+    "submission_id": "submission_062",
+    "language": "javascript",
+    "lines_of_code": 196,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "weak_crypto",
+      "path_traversal",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.53,
+    "reviewer_confidence": 0.73,
+    "time_to_review_minutes": 49
+  },
+  {
+    "submission_id": "submission_063",
+    "language": "javascript",
+    "lines_of_code": 385,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.93,
+    "reviewer_confidence": 0.88,
+    "time_to_review_minutes": 41
+  },
+  {
+    "submission_id": "submission_064",
+    "language": "javascript",
+    "lines_of_code": 226,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "command_injection"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.93,
+    "reviewer_confidence": 0.67,
+    "time_to_review_minutes": 101
+  },
+  {
+    "submission_id": "submission_065",
+    "language": "cpp",
+    "lines_of_code": 213,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "sql_injection",
+      "unsafe_deserialization",
+      "weak_crypto",
+      "command_injection"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0.8764415869967328,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.81,
+    "reviewer_confidence": 0.85,
+    "time_to_review_minutes": 13
+  },
+  {
+    "submission_id": "submission_066",
+    "language": "c",
+    "lines_of_code": 465,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "command_injection",
+      "hardcoded_credentials",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.7441346422667281
+    },
+    "code_quality_score": 0.58,
+    "reviewer_confidence": 0.81,
+    "time_to_review_minutes": 74
+  },
+  {
+    "submission_id": "submission_067",
+    "language": "javascript",
+    "lines_of_code": 230,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "sql_injection",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0.8229197192153591,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.59,
+    "reviewer_confidence": 0.91,
+    "time_to_review_minutes": 56
+  },
+  {
+    "submission_id": "submission_068",
+    "language": "cpp",
+    "lines_of_code": 287,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.67,
+    "reviewer_confidence": 0.7,
+    "time_to_review_minutes": 101
+  },
+  {
+    "submission_id": "submission_069",
+    "language": "cpp",
+    "lines_of_code": 453,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.64,
+    "reviewer_confidence": 0.65,
+    "time_to_review_minutes": 106
+  },
+  {
+    "submission_id": "submission_070",
+    "language": "javascript",
+    "lines_of_code": 58,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "xss",
+      "sql_injection"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.56,
+    "reviewer_confidence": 0.72,
+    "time_to_review_minutes": 68
+  },
+  {
+    "submission_id": "submission_071",
+    "language": "cpp",
+    "lines_of_code": 360,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "xss",
+      "buffer_overflow",
+      "command_injection"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.9447458408760084,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.66,
+    "reviewer_confidence": 0.93,
+    "time_to_review_minutes": 67
+  },
+  {
+    "submission_id": "submission_072",
+    "language": "python",
+    "lines_of_code": 215,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.9412048212836687,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.48,
+    "reviewer_confidence": 0.82,
+    "time_to_review_minutes": 68
+  },
+  {
+    "submission_id": "submission_073",
+    "language": "javascript",
+    "lines_of_code": 373,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "path_traversal"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.49,
+    "reviewer_confidence": 0.86,
+    "time_to_review_minutes": 92
+  },
+  {
+    "submission_id": "submission_074",
+    "language": "c",
+    "lines_of_code": 321,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.6845691368157355
+    },
+    "code_quality_score": 0.88,
+    "reviewer_confidence": 0.94,
+    "time_to_review_minutes": 52
+  },
+  {
+    "submission_id": "submission_075",
+    "language": "c",
+    "lines_of_code": 82,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.41,
+    "reviewer_confidence": 0.77,
+    "time_to_review_minutes": 36
+  },
+  {
+    "submission_id": "submission_076",
+    "language": "javascript",
+    "lines_of_code": 402,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.54,
+    "reviewer_confidence": 0.94,
+    "time_to_review_minutes": 45
+  },
+  {
+    "submission_id": "submission_077",
+    "language": "cpp",
+    "lines_of_code": 334,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.6,
+    "reviewer_confidence": 0.91,
+    "time_to_review_minutes": 94
+  },
+  {
+    "submission_id": "submission_078",
+    "language": "javascript",
+    "lines_of_code": 214,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.86,
+    "reviewer_confidence": 0.84,
+    "time_to_review_minutes": 34
+  },
+  {
+    "submission_id": "submission_079",
+    "language": "c",
+    "lines_of_code": 466,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.88,
+    "reviewer_confidence": 0.81,
+    "time_to_review_minutes": 65
+  },
+  {
+    "submission_id": "submission_080",
+    "language": "python",
+    "lines_of_code": 434,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "weak_crypto"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.49,
+    "reviewer_confidence": 0.76,
+    "time_to_review_minutes": 72
+  },
+  {
+    "submission_id": "submission_081",
+    "language": "cpp",
+    "lines_of_code": 422,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.56,
+    "reviewer_confidence": 0.8,
+    "time_to_review_minutes": 104
+  },
+  {
+    "submission_id": "submission_082",
+    "language": "javascript",
+    "lines_of_code": 191,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.82,
+    "reviewer_confidence": 0.77,
+    "time_to_review_minutes": 104
+  },
+  {
+    "submission_id": "submission_083",
+    "language": "python",
+    "lines_of_code": 164,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.77,
+    "reviewer_confidence": 0.76,
+    "time_to_review_minutes": 110
+  },
+  {
+    "submission_id": "submission_084",
+    "language": "c",
+    "lines_of_code": 124,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.86,
+    "reviewer_confidence": 0.97,
+    "time_to_review_minutes": 67
+  },
+  {
+    "submission_id": "submission_085",
+    "language": "java",
+    "lines_of_code": 324,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.52,
+    "reviewer_confidence": 0.92,
+    "time_to_review_minutes": 29
+  },
+  {
+    "submission_id": "submission_086",
+    "language": "c",
+    "lines_of_code": 201,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.83,
+    "reviewer_confidence": 0.89,
+    "time_to_review_minutes": 29
+  },
+  {
+    "submission_id": "submission_087",
+    "language": "c",
+    "lines_of_code": 194,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.55,
+    "reviewer_confidence": 0.77,
+    "time_to_review_minutes": 94
+  },
+  {
+    "submission_id": "submission_088",
+    "language": "python",
+    "lines_of_code": 62,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials",
+      "command_injection"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.6086463704369254
+    },
+    "code_quality_score": 0.45,
+    "reviewer_confidence": 0.8,
+    "time_to_review_minutes": 23
+  },
+  {
+    "submission_id": "submission_089",
+    "language": "cpp",
+    "lines_of_code": 334,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.49,
+    "reviewer_confidence": 0.8,
+    "time_to_review_minutes": 45
+  },
+  {
+    "submission_id": "submission_090",
+    "language": "python",
+    "lines_of_code": 283,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.56,
+    "reviewer_confidence": 0.88,
+    "time_to_review_minutes": 63
+  },
+  {
+    "submission_id": "submission_091",
+    "language": "java",
+    "lines_of_code": 113,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "unsafe_deserialization",
+      "sql_injection"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0.7157270450914003,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.73,
+    "reviewer_confidence": 0.77,
+    "time_to_review_minutes": 45
+  },
+  {
+    "submission_id": "submission_092",
+    "language": "cpp",
+    "lines_of_code": 371,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.66,
+    "reviewer_confidence": 0.76,
+    "time_to_review_minutes": 27
+  },
+  {
+    "submission_id": "submission_093",
+    "language": "java",
+    "lines_of_code": 439,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.42,
+    "reviewer_confidence": 0.74,
+    "time_to_review_minutes": 77
+  },
+  {
+    "submission_id": "submission_094",
+    "language": "c",
+    "lines_of_code": 304,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.48,
+    "reviewer_confidence": 0.68,
+    "time_to_review_minutes": 25
+  },
+  {
+    "submission_id": "submission_095",
+    "language": "javascript",
+    "lines_of_code": 261,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "unsafe_deserialization",
+      "hardcoded_credentials",
+      "sql_injection"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.71,
+    "reviewer_confidence": 0.86,
+    "time_to_review_minutes": 55
+  },
+  {
+    "submission_id": "submission_096",
+    "language": "javascript",
+    "lines_of_code": 95,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.88,
+    "reviewer_confidence": 0.8,
+    "time_to_review_minutes": 19
+  },
+  {
+    "submission_id": "submission_097",
+    "language": "java",
+    "lines_of_code": 76,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "sql_injection"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.68,
+    "reviewer_confidence": 0.66,
+    "time_to_review_minutes": 102
+  },
+  {
+    "submission_id": "submission_098",
+    "language": "javascript",
+    "lines_of_code": 495,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.48,
+    "reviewer_confidence": 0.76,
+    "time_to_review_minutes": 54
+  },
+  {
+    "submission_id": "submission_099",
+    "language": "cpp",
+    "lines_of_code": 415,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "command_injection",
+      "sql_injection",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.42,
+    "reviewer_confidence": 0.84,
+    "time_to_review_minutes": 31
+  },
+  {
+    "submission_id": "submission_100",
+    "language": "javascript",
+    "lines_of_code": 53,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.61,
+    "reviewer_confidence": 0.68,
+    "time_to_review_minutes": 117
+  },
+  {
+    "submission_id": "submission_101",
+    "language": "java",
+    "lines_of_code": 474,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.5,
+    "reviewer_confidence": 0.72,
+    "time_to_review_minutes": 73
+  },
+  {
+    "submission_id": "submission_102",
+    "language": "python",
+    "lines_of_code": 431,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.77,
+    "reviewer_confidence": 0.74,
+    "time_to_review_minutes": 52
+  },
+  {
+    "submission_id": "submission_103",
+    "language": "c",
+    "lines_of_code": 150,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "path_traversal",
+      "hardcoded_credentials"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.6981174250645819
+    },
+    "code_quality_score": 0.63,
+    "reviewer_confidence": 0.86,
+    "time_to_review_minutes": 62
+  },
+  {
+    "submission_id": "submission_104",
+    "language": "python",
+    "lines_of_code": 248,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "xss",
+      "buffer_overflow",
+      "sql_injection",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.8400285270210495,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.89,
+    "reviewer_confidence": 0.87,
+    "time_to_review_minutes": 118
+  },
+  {
+    "submission_id": "submission_105",
+    "language": "c",
+    "lines_of_code": 234,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.67,
+    "reviewer_confidence": 0.86,
+    "time_to_review_minutes": 34
+  },
+  {
+    "submission_id": "submission_106",
+    "language": "c",
+    "lines_of_code": 481,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.55,
+    "reviewer_confidence": 0.82,
+    "time_to_review_minutes": 44
+  },
+  {
+    "submission_id": "submission_107",
+    "language": "python",
+    "lines_of_code": 305,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "unsafe_deserialization",
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.9893590148090453,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.82,
+    "reviewer_confidence": 0.8,
+    "time_to_review_minutes": 55
+  },
+  {
+    "submission_id": "submission_108",
+    "language": "c",
+    "lines_of_code": 301,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.68,
+    "reviewer_confidence": 0.85,
+    "time_to_review_minutes": 106
+  },
+  {
+    "submission_id": "submission_109",
+    "language": "javascript",
+    "lines_of_code": 486,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "sql_injection"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.91,
+    "reviewer_confidence": 0.96,
+    "time_to_review_minutes": 5
+  },
+  {
+    "submission_id": "submission_110",
+    "language": "java",
+    "lines_of_code": 238,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow",
+      "sql_injection"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.9941880396353686,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.44,
+    "reviewer_confidence": 0.79,
+    "time_to_review_minutes": 7
+  },
+  {
+    "submission_id": "submission_111",
+    "language": "java",
+    "lines_of_code": 111,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.58,
+    "reviewer_confidence": 0.74,
+    "time_to_review_minutes": 118
+  },
+  {
+    "submission_id": "submission_112",
+    "language": "javascript",
+    "lines_of_code": 139,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "command_injection"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.41,
+    "reviewer_confidence": 0.68,
+    "time_to_review_minutes": 35
+  },
+  {
+    "submission_id": "submission_113",
+    "language": "cpp",
+    "lines_of_code": 346,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.81,
+    "reviewer_confidence": 0.74,
+    "time_to_review_minutes": 7
+  },
+  {
+    "submission_id": "submission_114",
+    "language": "c",
+    "lines_of_code": 424,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.81,
+    "reviewer_confidence": 0.72,
+    "time_to_review_minutes": 55
+  },
+  {
+    "submission_id": "submission_115",
+    "language": "cpp",
+    "lines_of_code": 139,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "weak_crypto",
+      "command_injection",
+      "xss",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.97,
+    "reviewer_confidence": 0.84,
+    "time_to_review_minutes": 10
+  },
+  {
+    "submission_id": "submission_116",
+    "language": "python",
+    "lines_of_code": 498,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.57,
+    "reviewer_confidence": 0.74,
+    "time_to_review_minutes": 66
+  },
+  {
+    "submission_id": "submission_117",
+    "language": "javascript",
+    "lines_of_code": 62,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.8,
+    "reviewer_confidence": 0.97,
+    "time_to_review_minutes": 29
+  },
+  {
+    "submission_id": "submission_118",
+    "language": "javascript",
+    "lines_of_code": 464,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.4,
+    "reviewer_confidence": 0.86,
+    "time_to_review_minutes": 116
+  },
+  {
+    "submission_id": "submission_119",
+    "language": "c",
+    "lines_of_code": 272,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.73,
+    "reviewer_confidence": 0.88,
+    "time_to_review_minutes": 106
+  },
+  {
+    "submission_id": "submission_120",
+    "language": "javascript",
+    "lines_of_code": 430,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.43,
+    "reviewer_confidence": 0.77,
+    "time_to_review_minutes": 81
+  },
+  {
+    "submission_id": "submission_121",
+    "language": "java",
+    "lines_of_code": 291,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.72,
+    "reviewer_confidence": 0.77,
+    "time_to_review_minutes": 120
+  },
+  {
+    "submission_id": "submission_122",
+    "language": "java",
+    "lines_of_code": 326,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.49,
+    "reviewer_confidence": 0.89,
+    "time_to_review_minutes": 49
+  },
+  {
+    "submission_id": "submission_123",
+    "language": "cpp",
+    "lines_of_code": 125,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "unsafe_deserialization",
+      "xss",
+      "hardcoded_credentials",
+      "command_injection"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.8442682445183202
+    },
+    "code_quality_score": 0.8,
+    "reviewer_confidence": 0.78,
+    "time_to_review_minutes": 60
+  },
+  {
+    "submission_id": "submission_124",
+    "language": "python",
+    "lines_of_code": 120,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.6,
+    "reviewer_confidence": 0.77,
+    "time_to_review_minutes": 64
+  },
+  {
+    "submission_id": "submission_125",
+    "language": "cpp",
+    "lines_of_code": 491,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.8,
+    "reviewer_confidence": 0.94,
+    "time_to_review_minutes": 48
+  },
+  {
+    "submission_id": "submission_126",
+    "language": "c",
+    "lines_of_code": 370,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.49,
+    "reviewer_confidence": 0.76,
+    "time_to_review_minutes": 85
+  },
+  {
+    "submission_id": "submission_127",
+    "language": "javascript",
+    "lines_of_code": 343,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.48,
+    "reviewer_confidence": 0.92,
+    "time_to_review_minutes": 31
+  },
+  {
+    "submission_id": "submission_128",
+    "language": "cpp",
+    "lines_of_code": 316,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow",
+      "path_traversal",
+      "weak_crypto",
+      "sql_injection"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.84,
+    "reviewer_confidence": 0.88,
+    "time_to_review_minutes": 105
+  },
+  {
+    "submission_id": "submission_129",
+    "language": "java",
+    "lines_of_code": 216,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.83,
+    "reviewer_confidence": 0.91,
+    "time_to_review_minutes": 75
+  },
+  {
+    "submission_id": "submission_130",
+    "language": "cpp",
+    "lines_of_code": 469,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.63,
+    "reviewer_confidence": 0.84,
+    "time_to_review_minutes": 100
+  },
+  {
+    "submission_id": "submission_131",
+    "language": "cpp",
+    "lines_of_code": 104,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.53,
+    "reviewer_confidence": 0.86,
+    "time_to_review_minutes": 24
+  },
+  {
+    "submission_id": "submission_132",
+    "language": "javascript",
+    "lines_of_code": 456,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.97,
+    "reviewer_confidence": 0.91,
+    "time_to_review_minutes": 68
+  },
+  {
+    "submission_id": "submission_133",
+    "language": "javascript",
+    "lines_of_code": 405,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.96,
+    "reviewer_confidence": 0.73,
+    "time_to_review_minutes": 56
+  },
+  {
+    "submission_id": "submission_134",
+    "language": "java",
+    "lines_of_code": 327,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.78,
+    "reviewer_confidence": 0.96,
+    "time_to_review_minutes": 29
+  },
+  {
+    "submission_id": "submission_135",
+    "language": "python",
+    "lines_of_code": 473,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow",
+      "command_injection",
+      "weak_crypto"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.44,
+    "reviewer_confidence": 0.8,
+    "time_to_review_minutes": 20
+  },
+  {
+    "submission_id": "submission_136",
+    "language": "cpp",
+    "lines_of_code": 388,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.64,
+    "reviewer_confidence": 0.88,
+    "time_to_review_minutes": 43
+  },
+  {
+    "submission_id": "submission_137",
+    "language": "java",
+    "lines_of_code": 367,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "path_traversal",
+      "xss"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.75,
+    "reviewer_confidence": 0.81,
+    "time_to_review_minutes": 83
+  },
+  {
+    "submission_id": "submission_138",
+    "language": "c",
+    "lines_of_code": 65,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "sql_injection",
+      "xss",
+      "hardcoded_credentials",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0.7767346531911898,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.8583524617504292
+    },
+    "code_quality_score": 0.84,
+    "reviewer_confidence": 0.9,
+    "time_to_review_minutes": 59
+  },
+  {
+    "submission_id": "submission_139",
+    "language": "c",
+    "lines_of_code": 229,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.96,
+    "reviewer_confidence": 0.88,
+    "time_to_review_minutes": 8
+  },
+  {
+    "submission_id": "submission_140",
+    "language": "cpp",
+    "lines_of_code": 97,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow",
+      "xss",
+      "hardcoded_credentials",
+      "path_traversal"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.7364058592465172
+    },
+    "code_quality_score": 0.54,
+    "reviewer_confidence": 0.97,
+    "time_to_review_minutes": 9
+  },
+  {
+    "submission_id": "submission_141",
+    "language": "java",
+    "lines_of_code": 55,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "xss",
+      "path_traversal",
+      "command_injection",
+      "sql_injection"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.95,
+    "reviewer_confidence": 0.8,
+    "time_to_review_minutes": 69
+  },
+  {
+    "submission_id": "submission_142",
+    "language": "javascript",
+    "lines_of_code": 406,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.73,
+    "reviewer_confidence": 0.91,
+    "time_to_review_minutes": 73
+  },
+  {
+    "submission_id": "submission_143",
+    "language": "python",
+    "lines_of_code": 139,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "command_injection"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.93,
+    "reviewer_confidence": 0.75,
+    "time_to_review_minutes": 25
+  },
+  {
+    "submission_id": "submission_144",
+    "language": "python",
+    "lines_of_code": 129,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "weak_crypto",
+      "sql_injection",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.52,
+    "reviewer_confidence": 0.81,
+    "time_to_review_minutes": 5
+  },
+  {
+    "submission_id": "submission_145",
+    "language": "cpp",
+    "lines_of_code": 463,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.79,
+    "reviewer_confidence": 0.71,
+    "time_to_review_minutes": 53
+  },
+  {
+    "submission_id": "submission_146",
+    "language": "python",
+    "lines_of_code": 399,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "unsafe_deserialization",
+      "weak_crypto"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.74,
+    "reviewer_confidence": 0.81,
+    "time_to_review_minutes": 96
+  },
+  {
+    "submission_id": "submission_147",
+    "language": "cpp",
+    "lines_of_code": 109,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.46,
+    "reviewer_confidence": 0.7,
+    "time_to_review_minutes": 99
+  },
+  {
+    "submission_id": "submission_148",
+    "language": "c",
+    "lines_of_code": 274,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.69,
+    "reviewer_confidence": 0.91,
+    "time_to_review_minutes": 60
+  },
+  {
+    "submission_id": "submission_149",
+    "language": "python",
+    "lines_of_code": 405,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.62,
+    "reviewer_confidence": 0.83,
+    "time_to_review_minutes": 58
+  },
+  {
+    "submission_id": "submission_150",
+    "language": "cpp",
+    "lines_of_code": 184,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "weak_crypto",
+      "sql_injection",
+      "command_injection",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0.9633343077048555,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.68,
+    "reviewer_confidence": 0.82,
+    "time_to_review_minutes": 36
+  },
+  {
+    "submission_id": "submission_151",
+    "language": "javascript",
+    "lines_of_code": 145,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow",
+      "path_traversal"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.93292818992811,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.79,
+    "reviewer_confidence": 0.83,
+    "time_to_review_minutes": 76
+  },
+  {
+    "submission_id": "submission_152",
+    "language": "java",
+    "lines_of_code": 454,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.79,
+    "reviewer_confidence": 0.84,
+    "time_to_review_minutes": 19
+  },
+  {
+    "submission_id": "submission_153",
+    "language": "c",
+    "lines_of_code": 118,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials",
+      "command_injection"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.8239926443281931
+    },
+    "code_quality_score": 0.41,
+    "reviewer_confidence": 0.67,
+    "time_to_review_minutes": 105
+  },
+  {
+    "submission_id": "submission_154",
+    "language": "python",
+    "lines_of_code": 213,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "sql_injection",
+      "hardcoded_credentials",
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0.9762194974206599,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.7992109055998018
+    },
+    "code_quality_score": 0.68,
+    "reviewer_confidence": 0.68,
+    "time_to_review_minutes": 54
+  },
+  {
+    "submission_id": "submission_155",
+    "language": "c",
+    "lines_of_code": 327,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.91,
+    "reviewer_confidence": 0.67,
+    "time_to_review_minutes": 90
+  },
+  {
+    "submission_id": "submission_156",
+    "language": "javascript",
+    "lines_of_code": 124,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.91,
+    "reviewer_confidence": 0.67,
+    "time_to_review_minutes": 70
+  },
+  {
+    "submission_id": "submission_157",
+    "language": "python",
+    "lines_of_code": 176,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.77,
+    "reviewer_confidence": 0.79,
+    "time_to_review_minutes": 85
+  },
+  {
+    "submission_id": "submission_158",
+    "language": "java",
+    "lines_of_code": 473,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.55,
+    "reviewer_confidence": 0.67,
+    "time_to_review_minutes": 60
+  },
+  {
+    "submission_id": "submission_159",
+    "language": "python",
+    "lines_of_code": 449,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.63,
+    "reviewer_confidence": 0.71,
+    "time_to_review_minutes": 97
+  },
+  {
+    "submission_id": "submission_160",
+    "language": "java",
+    "lines_of_code": 364,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials",
+      "xss"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.8848163719262203
+    },
+    "code_quality_score": 0.78,
+    "reviewer_confidence": 0.9,
+    "time_to_review_minutes": 25
+  },
+  {
+    "submission_id": "submission_161",
+    "language": "javascript",
+    "lines_of_code": 197,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.69,
+    "reviewer_confidence": 0.67,
+    "time_to_review_minutes": 81
+  },
+  {
+    "submission_id": "submission_162",
+    "language": "python",
+    "lines_of_code": 445,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.7924200364350122
+    },
+    "code_quality_score": 0.56,
+    "reviewer_confidence": 0.74,
+    "time_to_review_minutes": 88
+  },
+  {
+    "submission_id": "submission_163",
+    "language": "java",
+    "lines_of_code": 311,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "path_traversal",
+      "weak_crypto",
+      "xss"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.69,
+    "reviewer_confidence": 0.9,
+    "time_to_review_minutes": 112
+  },
+  {
+    "submission_id": "submission_164",
+    "language": "c",
+    "lines_of_code": 399,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.76,
+    "reviewer_confidence": 0.87,
+    "time_to_review_minutes": 78
+  },
+  {
+    "submission_id": "submission_165",
+    "language": "javascript",
+    "lines_of_code": 96,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.81,
+    "reviewer_confidence": 0.97,
+    "time_to_review_minutes": 73
+  },
+  {
+    "submission_id": "submission_166",
+    "language": "c",
+    "lines_of_code": 82,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.55,
+    "reviewer_confidence": 0.74,
+    "time_to_review_minutes": 39
+  },
+  {
+    "submission_id": "submission_167",
+    "language": "java",
+    "lines_of_code": 166,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.58,
+    "reviewer_confidence": 0.95,
+    "time_to_review_minutes": 35
+  },
+  {
+    "submission_id": "submission_168",
+    "language": "c",
+    "lines_of_code": 315,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "xss",
+      "weak_crypto",
+      "hardcoded_credentials"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.8028300346692039
+    },
+    "code_quality_score": 0.56,
+    "reviewer_confidence": 0.79,
+    "time_to_review_minutes": 89
+  },
+  {
+    "submission_id": "submission_169",
+    "language": "javascript",
+    "lines_of_code": 452,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.48,
+    "reviewer_confidence": 0.9,
+    "time_to_review_minutes": 42
+  },
+  {
+    "submission_id": "submission_170",
+    "language": "javascript",
+    "lines_of_code": 235,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.82,
+    "reviewer_confidence": 0.83,
+    "time_to_review_minutes": 31
+  },
+  {
+    "submission_id": "submission_171",
+    "language": "cpp",
+    "lines_of_code": 138,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.47,
+    "reviewer_confidence": 0.89,
+    "time_to_review_minutes": 42
+  },
+  {
+    "submission_id": "submission_172",
+    "language": "javascript",
+    "lines_of_code": 241,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials",
+      "unsafe_deserialization",
+      "xss"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.673690144102939
+    },
+    "code_quality_score": 0.82,
+    "reviewer_confidence": 0.96,
+    "time_to_review_minutes": 63
+  },
+  {
+    "submission_id": "submission_173",
+    "language": "c",
+    "lines_of_code": 242,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow",
+      "hardcoded_credentials",
+      "sql_injection"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0.9439343583971636,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.8435973553377136
+    },
+    "code_quality_score": 0.95,
+    "reviewer_confidence": 0.8,
+    "time_to_review_minutes": 75
+  },
+  {
+    "submission_id": "submission_174",
+    "language": "c",
+    "lines_of_code": 311,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.73,
+    "reviewer_confidence": 0.72,
+    "time_to_review_minutes": 11
+  },
+  {
+    "submission_id": "submission_175",
+    "language": "cpp",
+    "lines_of_code": 300,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.75,
+    "reviewer_confidence": 0.81,
+    "time_to_review_minutes": 54
+  },
+  {
+    "submission_id": "submission_176",
+    "language": "java",
+    "lines_of_code": 439,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow",
+      "hardcoded_credentials"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.56,
+    "reviewer_confidence": 0.83,
+    "time_to_review_minutes": 39
+  },
+  {
+    "submission_id": "submission_177",
+    "language": "javascript",
+    "lines_of_code": 430,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.81,
+    "reviewer_confidence": 0.72,
+    "time_to_review_minutes": 119
+  },
+  {
+    "submission_id": "submission_178",
+    "language": "c",
+    "lines_of_code": 369,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.82,
+    "reviewer_confidence": 0.74,
+    "time_to_review_minutes": 35
+  },
+  {
+    "submission_id": "submission_179",
+    "language": "javascript",
+    "lines_of_code": 127,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "unsafe_deserialization",
+      "weak_crypto",
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.8045908131505702,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.85,
+    "reviewer_confidence": 0.71,
+    "time_to_review_minutes": 110
+  },
+  {
+    "submission_id": "submission_180",
+    "language": "cpp",
+    "lines_of_code": 96,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials"
+    ],
+    "vulnerability_count": 1,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.7713720822493496
+    },
+    "code_quality_score": 0.88,
+    "reviewer_confidence": 0.69,
+    "time_to_review_minutes": 36
+  },
+  {
+    "submission_id": "submission_181",
+    "language": "cpp",
+    "lines_of_code": 104,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials",
+      "buffer_overflow",
+      "weak_crypto",
+      "command_injection"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.8006336722355646,
+      "hardcoded_credentials": 0.7305579846642261
+    },
+    "code_quality_score": 0.66,
+    "reviewer_confidence": 0.73,
+    "time_to_review_minutes": 113
+  },
+  {
+    "submission_id": "submission_182",
+    "language": "python",
+    "lines_of_code": 485,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "command_injection",
+      "buffer_overflow",
+      "unsafe_deserialization",
+      "xss"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.9230105843405338,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.41,
+    "reviewer_confidence": 0.9,
+    "time_to_review_minutes": 31
+  },
+  {
+    "submission_id": "submission_183",
+    "language": "cpp",
+    "lines_of_code": 309,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "unsafe_deserialization",
+      "sql_injection",
+      "xss"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0.8846913502839967,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.76,
+    "reviewer_confidence": 0.77,
+    "time_to_review_minutes": 95
+  },
+  {
+    "submission_id": "submission_184",
+    "language": "python",
+    "lines_of_code": 407,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.8,
+    "reviewer_confidence": 0.71,
+    "time_to_review_minutes": 56
+  },
+  {
+    "submission_id": "submission_185",
+    "language": "javascript",
+    "lines_of_code": 416,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "weak_crypto",
+      "hardcoded_credentials",
+      "buffer_overflow"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0.7138332179198466
+    },
+    "code_quality_score": 0.97,
+    "reviewer_confidence": 0.88,
+    "time_to_review_minutes": 77
+  },
+  {
+    "submission_id": "submission_186",
+    "language": "javascript",
+    "lines_of_code": 83,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.67,
+    "reviewer_confidence": 0.91,
+    "time_to_review_minutes": 54
+  },
+  {
+    "submission_id": "submission_187",
+    "language": "c",
+    "lines_of_code": 267,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "sql_injection",
+      "xss",
+      "weak_crypto",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0.7268382715523891,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.61,
+    "reviewer_confidence": 0.74,
+    "time_to_review_minutes": 38
+  },
+  {
+    "submission_id": "submission_188",
+    "language": "cpp",
+    "lines_of_code": 68,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "xss",
+      "weak_crypto"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.98,
+    "reviewer_confidence": 0.77,
+    "time_to_review_minutes": 102
+  },
+  {
+    "submission_id": "submission_189",
+    "language": "javascript",
+    "lines_of_code": 406,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "buffer_overflow",
+      "path_traversal"
+    ],
+    "vulnerability_count": 2,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.9105648041517512,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.45,
+    "reviewer_confidence": 0.96,
+    "time_to_review_minutes": 62
+  },
+  {
+    "submission_id": "submission_190",
+    "language": "javascript",
+    "lines_of_code": 259,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "path_traversal",
+      "weak_crypto",
+      "buffer_overflow",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.54,
+    "reviewer_confidence": 0.68,
+    "time_to_review_minutes": 11
+  },
+  {
+    "submission_id": "submission_191",
+    "language": "c",
+    "lines_of_code": 451,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.91,
+    "reviewer_confidence": 0.94,
+    "time_to_review_minutes": 99
+  },
+  {
+    "submission_id": "submission_192",
+    "language": "javascript",
+    "lines_of_code": 463,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "weak_crypto",
+      "buffer_overflow",
+      "command_injection",
+      "sql_injection"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.56,
+    "reviewer_confidence": 0.91,
+    "time_to_review_minutes": 73
+  },
+  {
+    "submission_id": "submission_193",
+    "language": "python",
+    "lines_of_code": 333,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.85,
+    "reviewer_confidence": 0.89,
+    "time_to_review_minutes": 24
+  },
+  {
+    "submission_id": "submission_194",
+    "language": "c",
+    "lines_of_code": 175,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.86,
+    "reviewer_confidence": 0.76,
+    "time_to_review_minutes": 26
+  },
+  {
+    "submission_id": "submission_195",
+    "language": "java",
+    "lines_of_code": 60,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.7,
+    "reviewer_confidence": 0.95,
+    "time_to_review_minutes": 55
+  },
+  {
+    "submission_id": "submission_196",
+    "language": "javascript",
+    "lines_of_code": 491,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "hardcoded_credentials",
+      "weak_crypto",
+      "buffer_overflow",
+      "unsafe_deserialization"
+    ],
+    "vulnerability_count": 4,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0.921793821207106,
+      "hardcoded_credentials": 0.7721593509238007
+    },
+    "code_quality_score": 0.67,
+    "reviewer_confidence": 0.8,
+    "time_to_review_minutes": 95
+  },
+  {
+    "submission_id": "submission_197",
+    "language": "python",
+    "lines_of_code": 132,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.78,
+    "reviewer_confidence": 0.9,
+    "time_to_review_minutes": 13
+  },
+  {
+    "submission_id": "submission_198",
+    "language": "cpp",
+    "lines_of_code": 396,
+    "is_vulnerable": true,
+    "vulnerabilities_found": [
+      "command_injection",
+      "path_traversal",
+      "xss"
+    ],
+    "vulnerability_count": 3,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.85,
+    "reviewer_confidence": 0.83,
+    "time_to_review_minutes": 97
+  },
+  {
+    "submission_id": "submission_199",
+    "language": "cpp",
+    "lines_of_code": 288,
+    "is_vulnerable": false,
+    "vulnerabilities_found": [],
+    "vulnerability_count": 0,
+    "severity_scores": {
+      "sql_injection": 0,
+      "buffer_overflow": 0,
+      "hardcoded_credentials": 0
+    },
+    "code_quality_score": 0.97,
+    "reviewer_confidence": 0.96,
+    "time_to_review_minutes": 50
+  }
+]

@@ -1,0 +1,71 @@
+﻿{
+    "phase":  "Phase 2c",
+    "deployment_status":  "ready_for_github_release",
+    "total_records":  2825,
+    "projects":  {
+                     "12":  {
+                                "records":  100,
+                                "title":  "Multimodal Agent",
+                                "value_range":  "0.08-0.94",
+                                "key_metric":  "alignment_score",
+                                "signal":  "Alignment scores 0.08 (severe) to 0.94 (perfect)"
+                            },
+                     "11":  {
+                                "records":  500,
+                                "title":  "Adaptive Learning Agent",
+                                "value_range":  "0.001-0.08/session",
+                                "key_metric":  "improvement_rate",
+                                "signal":  "Performance 0.38→0.88, learning style impact 15-25%"
+                            },
+                     "16":  {
+                                "records":  150,
+                                "title":  "Constraints Reasoning Agent",
+                                "value_range":  "0-24",
+                                "key_metric":  "solution_count",
+                                "signal":  "30% unsatisfiable, solution counts 0-24+"
+                            },
+                     "18":  {
+                                "records":  1457,
+                                "title":  "Production AI System (Capstone)",
+                                "value_range":  "Boolean",
+                                "key_metric":  "converted",
+                                "signal":  "Rank 1=100% conversion, confidence\u003e0.92=convert"
+                            },
+                     "15":  {
+                                "records":  43,
+                                "title":  "Federated Learning Agent",
+                                "value_range":  "0.3-0.9",
+                                "key_metric":  "data_heterogeneity",
+                                "signal":  "Global slower than local due to non-IID effect"
+                            },
+                     "17":  {
+                                "records":  200,
+                                "title":  "Causal Reasoning Agent",
+                                "value_range":  "0.0-0.82",
+                                "key_metric":  "confounder_bias",
+                                "signal":  "Confounder bias 0.0-0.82, spurious correlations"
+                            },
+                     "14":  {
+                                "records":  100,
+                                "title":  "Collaboration Agent",
+                                "value_range":  "0.85-0.99",
+                                "key_metric":  "ot_success_rate",
+                                "signal":  "Conflict rate 0-33%, lock efficacy 70-99%, OT success 85-99%"
+                            },
+                     "10":  {
+                                "records":  75,
+                                "title":  "Autonomous Planning \u0026 Executor",
+                                "value_range":  "0-12",
+                                "key_metric":  "solution_count",
+                                "signal":  "75% solvable, 25% unsatisfiable"
+                            },
+                     "13":  {
+                                "records":  200,
+                                "title":  "Code Reviewer Agent",
+                                "value_range":  "Boolean",
+                                "key_metric":  "is_vulnerable",
+                                "signal":  "45% vulnerable, SQL injection + buffer overflow patterns"
+                            }
+                 },
+    "generated_at":  "2026-07-06T02:53:00Z"
+}

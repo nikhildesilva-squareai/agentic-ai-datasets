@@ -1,0 +1,2552 @@
+[
+  {
+    "problem_id": "csp_problem_000",
+    "num_variables": 10,
+    "num_constraints": 11,
+    "constraint_tightness": 0.47,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic",
+      "all_different"
+    ],
+    "solve_time_ms": 17187.7,
+    "search_nodes_explored": 707042,
+    "backtrack_count": 90561,
+    "constraint_propagation_strength": 0.66
+  },
+  {
+    "problem_id": "csp_problem_001",
+    "num_variables": 10,
+    "num_constraints": 15,
+    "constraint_tightness": 0.78,
+    "is_satisfiable": true,
+    "solution_count": 4,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "all_different",
+      "arithmetic"
+    ],
+    "solve_time_ms": 3200.4,
+    "search_nodes_explored": 927845,
+    "backtrack_count": 79265,
+    "constraint_propagation_strength": 0.9
+  },
+  {
+    "problem_id": "csp_problem_002",
+    "num_variables": 8,
+    "num_constraints": 14,
+    "constraint_tightness": 0.49,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational",
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 5640.5,
+    "search_nodes_explored": 475167,
+    "backtrack_count": 67069,
+    "constraint_propagation_strength": 0.5
+  },
+  {
+    "problem_id": "csp_problem_003",
+    "num_variables": 4,
+    "num_constraints": 5,
+    "constraint_tightness": 0.45,
+    "is_satisfiable": true,
+    "solution_count": 18,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 4906.2,
+    "search_nodes_explored": 372943,
+    "backtrack_count": 76021,
+    "constraint_propagation_strength": 0.79
+  },
+  {
+    "problem_id": "csp_problem_004",
+    "num_variables": 10,
+    "num_constraints": 14,
+    "constraint_tightness": 0.61,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 11648.0,
+    "search_nodes_explored": 419667,
+    "backtrack_count": 69822,
+    "constraint_propagation_strength": 0.75
+  },
+  {
+    "problem_id": "csp_problem_005",
+    "num_variables": 4,
+    "num_constraints": 7,
+    "constraint_tightness": 0.94,
+    "is_satisfiable": true,
+    "solution_count": 5,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic",
+      "relational"
+    ],
+    "solve_time_ms": 2226.4,
+    "search_nodes_explored": 603817,
+    "backtrack_count": 8932,
+    "constraint_propagation_strength": 0.58
+  },
+  {
+    "problem_id": "csp_problem_006",
+    "num_variables": 5,
+    "num_constraints": 5,
+    "constraint_tightness": 0.26,
+    "is_satisfiable": true,
+    "solution_count": 10,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic",
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 4992.9,
+    "search_nodes_explored": 915646,
+    "backtrack_count": 26813,
+    "constraint_propagation_strength": 0.76
+  },
+  {
+    "problem_id": "csp_problem_007",
+    "num_variables": 7,
+    "num_constraints": 14,
+    "constraint_tightness": 0.51,
+    "is_satisfiable": true,
+    "solution_count": 24,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic",
+      "all_different"
+    ],
+    "solve_time_ms": 219.9,
+    "search_nodes_explored": 266975,
+    "backtrack_count": 42102,
+    "constraint_propagation_strength": 0.66
+  },
+  {
+    "problem_id": "csp_problem_008",
+    "num_variables": 9,
+    "num_constraints": 9,
+    "constraint_tightness": 0.47,
+    "is_satisfiable": true,
+    "solution_count": 6,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 1311.7,
+    "search_nodes_explored": 646316,
+    "backtrack_count": 12761,
+    "constraint_propagation_strength": 0.58
+  },
+  {
+    "problem_id": "csp_problem_009",
+    "num_variables": 7,
+    "num_constraints": 11,
+    "constraint_tightness": 0.22,
+    "is_satisfiable": true,
+    "solution_count": 9,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 2350.8,
+    "search_nodes_explored": 776398,
+    "backtrack_count": 63470,
+    "constraint_propagation_strength": 0.88
+  },
+  {
+    "problem_id": "csp_problem_010",
+    "num_variables": 5,
+    "num_constraints": 9,
+    "constraint_tightness": 0.3,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "relational",
+      "logical"
+    ],
+    "solve_time_ms": 26657.5,
+    "search_nodes_explored": 484253,
+    "backtrack_count": 72240,
+    "constraint_propagation_strength": 0.39
+  },
+  {
+    "problem_id": "csp_problem_011",
+    "num_variables": 11,
+    "num_constraints": 15,
+    "constraint_tightness": 0.59,
+    "is_satisfiable": true,
+    "solution_count": 14,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 3113.1,
+    "search_nodes_explored": 963863,
+    "backtrack_count": 51710,
+    "constraint_propagation_strength": 0.71
+  },
+  {
+    "problem_id": "csp_problem_012",
+    "num_variables": 12,
+    "num_constraints": 18,
+    "constraint_tightness": 0.66,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "relational",
+      "logical"
+    ],
+    "solve_time_ms": 22412.0,
+    "search_nodes_explored": 576347,
+    "backtrack_count": 57717,
+    "constraint_propagation_strength": 0.5
+  },
+  {
+    "problem_id": "csp_problem_013",
+    "num_variables": 8,
+    "num_constraints": 9,
+    "constraint_tightness": 0.46,
+    "is_satisfiable": true,
+    "solution_count": 11,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "logical"
+    ],
+    "solve_time_ms": 621.5,
+    "search_nodes_explored": 141414,
+    "backtrack_count": 94683,
+    "constraint_propagation_strength": 0.69
+  },
+  {
+    "problem_id": "csp_problem_014",
+    "num_variables": 11,
+    "num_constraints": 16,
+    "constraint_tightness": 0.72,
+    "is_satisfiable": true,
+    "solution_count": 8,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "arithmetic",
+      "logical"
+    ],
+    "solve_time_ms": 352.8,
+    "search_nodes_explored": 82524,
+    "backtrack_count": 55375,
+    "constraint_propagation_strength": 0.74
+  },
+  {
+    "problem_id": "csp_problem_015",
+    "num_variables": 12,
+    "num_constraints": 24,
+    "constraint_tightness": 0.81,
+    "is_satisfiable": true,
+    "solution_count": 18,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational",
+      "all_different"
+    ],
+    "solve_time_ms": 2054.5,
+    "search_nodes_explored": 743914,
+    "backtrack_count": 84884,
+    "constraint_propagation_strength": 0.38
+  },
+  {
+    "problem_id": "csp_problem_016",
+    "num_variables": 8,
+    "num_constraints": 13,
+    "constraint_tightness": 0.65,
+    "is_satisfiable": true,
+    "solution_count": 12,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "logical"
+    ],
+    "solve_time_ms": 124.8,
+    "search_nodes_explored": 688032,
+    "backtrack_count": 85370,
+    "constraint_propagation_strength": 0.67
+  },
+  {
+    "problem_id": "csp_problem_017",
+    "num_variables": 8,
+    "num_constraints": 16,
+    "constraint_tightness": 0.93,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 12332.9,
+    "search_nodes_explored": 394716,
+    "backtrack_count": 49157,
+    "constraint_propagation_strength": 0.74
+  },
+  {
+    "problem_id": "csp_problem_018",
+    "num_variables": 12,
+    "num_constraints": 21,
+    "constraint_tightness": 0.52,
+    "is_satisfiable": true,
+    "solution_count": 14,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 3946.1,
+    "search_nodes_explored": 274964,
+    "backtrack_count": 21211,
+    "constraint_propagation_strength": 0.31
+  },
+  {
+    "problem_id": "csp_problem_019",
+    "num_variables": 8,
+    "num_constraints": 13,
+    "constraint_tightness": 0.52,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 18437.9,
+    "search_nodes_explored": 30701,
+    "backtrack_count": 74869,
+    "constraint_propagation_strength": 0.59
+  },
+  {
+    "problem_id": "csp_problem_020",
+    "num_variables": 9,
+    "num_constraints": 12,
+    "constraint_tightness": 0.34,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different",
+      "arithmetic",
+      "logical"
+    ],
+    "solve_time_ms": 11062.9,
+    "search_nodes_explored": 820328,
+    "backtrack_count": 48434,
+    "constraint_propagation_strength": 0.47
+  },
+  {
+    "problem_id": "csp_problem_021",
+    "num_variables": 10,
+    "num_constraints": 12,
+    "constraint_tightness": 0.34,
+    "is_satisfiable": true,
+    "solution_count": 21,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "relational",
+      "all_different"
+    ],
+    "solve_time_ms": 542.9,
+    "search_nodes_explored": 663454,
+    "backtrack_count": 43778,
+    "constraint_propagation_strength": 0.69
+  },
+  {
+    "problem_id": "csp_problem_022",
+    "num_variables": 4,
+    "num_constraints": 4,
+    "constraint_tightness": 0.9,
+    "is_satisfiable": true,
+    "solution_count": 23,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 593.0,
+    "search_nodes_explored": 159646,
+    "backtrack_count": 38549,
+    "constraint_propagation_strength": 0.42
+  },
+  {
+    "problem_id": "csp_problem_023",
+    "num_variables": 11,
+    "num_constraints": 17,
+    "constraint_tightness": 0.92,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "arithmetic",
+      "relational"
+    ],
+    "solve_time_ms": 8358.4,
+    "search_nodes_explored": 331455,
+    "backtrack_count": 80382,
+    "constraint_propagation_strength": 0.34
+  },
+  {
+    "problem_id": "csp_problem_024",
+    "num_variables": 5,
+    "num_constraints": 6,
+    "constraint_tightness": 0.73,
+    "is_satisfiable": true,
+    "solution_count": 9,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 4553.7,
+    "search_nodes_explored": 893263,
+    "backtrack_count": 65976,
+    "constraint_propagation_strength": 0.83
+  },
+  {
+    "problem_id": "csp_problem_025",
+    "num_variables": 12,
+    "num_constraints": 22,
+    "constraint_tightness": 0.95,
+    "is_satisfiable": true,
+    "solution_count": 13,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different",
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 2944.5,
+    "search_nodes_explored": 415420,
+    "backtrack_count": 63071,
+    "constraint_propagation_strength": 0.76
+  },
+  {
+    "problem_id": "csp_problem_026",
+    "num_variables": 6,
+    "num_constraints": 7,
+    "constraint_tightness": 0.86,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational",
+      "arithmetic",
+      "all_different"
+    ],
+    "solve_time_ms": 28274.6,
+    "search_nodes_explored": 286567,
+    "backtrack_count": 58473,
+    "constraint_propagation_strength": 0.39
+  },
+  {
+    "problem_id": "csp_problem_027",
+    "num_variables": 8,
+    "num_constraints": 10,
+    "constraint_tightness": 0.68,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 23261.2,
+    "search_nodes_explored": 964288,
+    "backtrack_count": 21577,
+    "constraint_propagation_strength": 0.33
+  },
+  {
+    "problem_id": "csp_problem_028",
+    "num_variables": 7,
+    "num_constraints": 14,
+    "constraint_tightness": 0.37,
+    "is_satisfiable": true,
+    "solution_count": 11,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "relational",
+      "all_different"
+    ],
+    "solve_time_ms": 2306.6,
+    "search_nodes_explored": 367473,
+    "backtrack_count": 83303,
+    "constraint_propagation_strength": 0.41
+  },
+  {
+    "problem_id": "csp_problem_029",
+    "num_variables": 12,
+    "num_constraints": 14,
+    "constraint_tightness": 0.43,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic",
+      "relational",
+      "logical"
+    ],
+    "solve_time_ms": 26966.2,
+    "search_nodes_explored": 379715,
+    "backtrack_count": 98621,
+    "constraint_propagation_strength": 0.94
+  },
+  {
+    "problem_id": "csp_problem_030",
+    "num_variables": 4,
+    "num_constraints": 7,
+    "constraint_tightness": 0.43,
+    "is_satisfiable": true,
+    "solution_count": 9,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 3699.1,
+    "search_nodes_explored": 912225,
+    "backtrack_count": 25796,
+    "constraint_propagation_strength": 0.85
+  },
+  {
+    "problem_id": "csp_problem_031",
+    "num_variables": 6,
+    "num_constraints": 7,
+    "constraint_tightness": 0.9,
+    "is_satisfiable": true,
+    "solution_count": 5,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "relational"
+    ],
+    "solve_time_ms": 4700.5,
+    "search_nodes_explored": 769167,
+    "backtrack_count": 11123,
+    "constraint_propagation_strength": 0.59
+  },
+  {
+    "problem_id": "csp_problem_032",
+    "num_variables": 10,
+    "num_constraints": 13,
+    "constraint_tightness": 0.38,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic",
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 5767.6,
+    "search_nodes_explored": 909854,
+    "backtrack_count": 72756,
+    "constraint_propagation_strength": 0.65
+  },
+  {
+    "problem_id": "csp_problem_033",
+    "num_variables": 5,
+    "num_constraints": 8,
+    "constraint_tightness": 0.74,
+    "is_satisfiable": true,
+    "solution_count": 12,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different",
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 4811.6,
+    "search_nodes_explored": 866959,
+    "backtrack_count": 5466,
+    "constraint_propagation_strength": 0.47
+  },
+  {
+    "problem_id": "csp_problem_034",
+    "num_variables": 7,
+    "num_constraints": 7,
+    "constraint_tightness": 0.49,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic",
+      "logical"
+    ],
+    "solve_time_ms": 20603.2,
+    "search_nodes_explored": 240682,
+    "backtrack_count": 43387,
+    "constraint_propagation_strength": 0.85
+  },
+  {
+    "problem_id": "csp_problem_035",
+    "num_variables": 4,
+    "num_constraints": 4,
+    "constraint_tightness": 0.84,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different",
+      "relational",
+      "logical"
+    ],
+    "solve_time_ms": 22878.9,
+    "search_nodes_explored": 415691,
+    "backtrack_count": 57742,
+    "constraint_propagation_strength": 0.61
+  },
+  {
+    "problem_id": "csp_problem_036",
+    "num_variables": 5,
+    "num_constraints": 8,
+    "constraint_tightness": 0.94,
+    "is_satisfiable": true,
+    "solution_count": 12,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "relational",
+      "logical"
+    ],
+    "solve_time_ms": 4777.6,
+    "search_nodes_explored": 274462,
+    "backtrack_count": 34326,
+    "constraint_propagation_strength": 0.58
+  },
+  {
+    "problem_id": "csp_problem_037",
+    "num_variables": 7,
+    "num_constraints": 12,
+    "constraint_tightness": 0.72,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic",
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 5389.2,
+    "search_nodes_explored": 719675,
+    "backtrack_count": 85316,
+    "constraint_propagation_strength": 0.79
+  },
+  {
+    "problem_id": "csp_problem_038",
+    "num_variables": 9,
+    "num_constraints": 12,
+    "constraint_tightness": 0.68,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "logical"
+    ],
+    "solve_time_ms": 29008.6,
+    "search_nodes_explored": 537487,
+    "backtrack_count": 86647,
+    "constraint_propagation_strength": 0.47
+  },
+  {
+    "problem_id": "csp_problem_039",
+    "num_variables": 10,
+    "num_constraints": 19,
+    "constraint_tightness": 0.63,
+    "is_satisfiable": true,
+    "solution_count": 19,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "relational",
+      "all_different"
+    ],
+    "solve_time_ms": 1531.1,
+    "search_nodes_explored": 329879,
+    "backtrack_count": 63077,
+    "constraint_propagation_strength": 0.68
+  },
+  {
+    "problem_id": "csp_problem_040",
+    "num_variables": 11,
+    "num_constraints": 12,
+    "constraint_tightness": 0.83,
+    "is_satisfiable": true,
+    "solution_count": 9,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 1884.8,
+    "search_nodes_explored": 38298,
+    "backtrack_count": 11736,
+    "constraint_propagation_strength": 0.86
+  },
+  {
+    "problem_id": "csp_problem_041",
+    "num_variables": 12,
+    "num_constraints": 23,
+    "constraint_tightness": 0.92,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "logical"
+    ],
+    "solve_time_ms": 8305.0,
+    "search_nodes_explored": 213731,
+    "backtrack_count": 72973,
+    "constraint_propagation_strength": 0.72
+  },
+  {
+    "problem_id": "csp_problem_042",
+    "num_variables": 6,
+    "num_constraints": 10,
+    "constraint_tightness": 0.38,
+    "is_satisfiable": true,
+    "solution_count": 8,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 4926.7,
+    "search_nodes_explored": 691668,
+    "backtrack_count": 72051,
+    "constraint_propagation_strength": 0.62
+  },
+  {
+    "problem_id": "csp_problem_043",
+    "num_variables": 6,
+    "num_constraints": 10,
+    "constraint_tightness": 0.94,
+    "is_satisfiable": true,
+    "solution_count": 7,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different",
+      "relational",
+      "logical"
+    ],
+    "solve_time_ms": 839.7,
+    "search_nodes_explored": 127110,
+    "backtrack_count": 5869,
+    "constraint_propagation_strength": 0.83
+  },
+  {
+    "problem_id": "csp_problem_044",
+    "num_variables": 7,
+    "num_constraints": 9,
+    "constraint_tightness": 0.21,
+    "is_satisfiable": true,
+    "solution_count": 1,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "logical",
+      "arithmetic",
+      "relational"
+    ],
+    "solve_time_ms": 1897.6,
+    "search_nodes_explored": 47610,
+    "backtrack_count": 3906,
+    "constraint_propagation_strength": 0.63
+  },
+  {
+    "problem_id": "csp_problem_045",
+    "num_variables": 12,
+    "num_constraints": 24,
+    "constraint_tightness": 0.56,
+    "is_satisfiable": true,
+    "solution_count": 22,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 2739.2,
+    "search_nodes_explored": 857656,
+    "backtrack_count": 38728,
+    "constraint_propagation_strength": 0.42
+  },
+  {
+    "problem_id": "csp_problem_046",
+    "num_variables": 5,
+    "num_constraints": 7,
+    "constraint_tightness": 0.89,
+    "is_satisfiable": true,
+    "solution_count": 2,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational",
+      "arithmetic",
+      "all_different"
+    ],
+    "solve_time_ms": 3206.1,
+    "search_nodes_explored": 89283,
+    "backtrack_count": 77284,
+    "constraint_propagation_strength": 0.63
+  },
+  {
+    "problem_id": "csp_problem_047",
+    "num_variables": 11,
+    "num_constraints": 15,
+    "constraint_tightness": 0.79,
+    "is_satisfiable": true,
+    "solution_count": 14,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "all_different",
+      "logical"
+    ],
+    "solve_time_ms": 1547.3,
+    "search_nodes_explored": 908538,
+    "backtrack_count": 77162,
+    "constraint_propagation_strength": 0.51
+  },
+  {
+    "problem_id": "csp_problem_048",
+    "num_variables": 5,
+    "num_constraints": 5,
+    "constraint_tightness": 0.35,
+    "is_satisfiable": true,
+    "solution_count": 1,
+    "variable_types": "binary",
+    "constraint_types": [
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 18.5,
+    "search_nodes_explored": 857174,
+    "backtrack_count": 36562,
+    "constraint_propagation_strength": 0.91
+  },
+  {
+    "problem_id": "csp_problem_049",
+    "num_variables": 10,
+    "num_constraints": 17,
+    "constraint_tightness": 0.83,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 15897.8,
+    "search_nodes_explored": 940553,
+    "backtrack_count": 87614,
+    "constraint_propagation_strength": 0.55
+  },
+  {
+    "problem_id": "csp_problem_050",
+    "num_variables": 5,
+    "num_constraints": 5,
+    "constraint_tightness": 0.49,
+    "is_satisfiable": true,
+    "solution_count": 21,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "relational"
+    ],
+    "solve_time_ms": 452.4,
+    "search_nodes_explored": 881662,
+    "backtrack_count": 29464,
+    "constraint_propagation_strength": 0.94
+  },
+  {
+    "problem_id": "csp_problem_051",
+    "num_variables": 11,
+    "num_constraints": 19,
+    "constraint_tightness": 0.28,
+    "is_satisfiable": true,
+    "solution_count": 11,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "relational",
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 210.7,
+    "search_nodes_explored": 645158,
+    "backtrack_count": 1971,
+    "constraint_propagation_strength": 0.54
+  },
+  {
+    "problem_id": "csp_problem_052",
+    "num_variables": 7,
+    "num_constraints": 13,
+    "constraint_tightness": 0.61,
+    "is_satisfiable": true,
+    "solution_count": 14,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic",
+      "logical",
+      "relational"
+    ],
+    "solve_time_ms": 797.4,
+    "search_nodes_explored": 636515,
+    "backtrack_count": 60176,
+    "constraint_propagation_strength": 0.81
+  },
+  {
+    "problem_id": "csp_problem_053",
+    "num_variables": 12,
+    "num_constraints": 18,
+    "constraint_tightness": 0.62,
+    "is_satisfiable": true,
+    "solution_count": 18,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different",
+      "arithmetic",
+      "relational"
+    ],
+    "solve_time_ms": 3908.2,
+    "search_nodes_explored": 76276,
+    "backtrack_count": 47721,
+    "constraint_propagation_strength": 0.32
+  },
+  {
+    "problem_id": "csp_problem_054",
+    "num_variables": 10,
+    "num_constraints": 12,
+    "constraint_tightness": 0.47,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "logical",
+      "arithmetic",
+      "all_different"
+    ],
+    "solve_time_ms": 22330.3,
+    "search_nodes_explored": 248347,
+    "backtrack_count": 16581,
+    "constraint_propagation_strength": 0.31
+  },
+  {
+    "problem_id": "csp_problem_055",
+    "num_variables": 10,
+    "num_constraints": 15,
+    "constraint_tightness": 0.84,
+    "is_satisfiable": true,
+    "solution_count": 15,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 1514.3,
+    "search_nodes_explored": 82580,
+    "backtrack_count": 72521,
+    "constraint_propagation_strength": 0.86
+  },
+  {
+    "problem_id": "csp_problem_056",
+    "num_variables": 9,
+    "num_constraints": 11,
+    "constraint_tightness": 0.91,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "relational",
+      "logical"
+    ],
+    "solve_time_ms": 12858.9,
+    "search_nodes_explored": 123599,
+    "backtrack_count": 60367,
+    "constraint_propagation_strength": 0.62
+  },
+  {
+    "problem_id": "csp_problem_057",
+    "num_variables": 5,
+    "num_constraints": 10,
+    "constraint_tightness": 0.3,
+    "is_satisfiable": true,
+    "solution_count": 24,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic",
+      "all_different"
+    ],
+    "solve_time_ms": 483.8,
+    "search_nodes_explored": 705764,
+    "backtrack_count": 84538,
+    "constraint_propagation_strength": 0.66
+  },
+  {
+    "problem_id": "csp_problem_058",
+    "num_variables": 10,
+    "num_constraints": 12,
+    "constraint_tightness": 0.4,
+    "is_satisfiable": true,
+    "solution_count": 14,
+    "variable_types": "binary",
+    "constraint_types": [
+      "logical"
+    ],
+    "solve_time_ms": 1672.0,
+    "search_nodes_explored": 616279,
+    "backtrack_count": 9758,
+    "constraint_propagation_strength": 0.59
+  },
+  {
+    "problem_id": "csp_problem_059",
+    "num_variables": 8,
+    "num_constraints": 13,
+    "constraint_tightness": 0.4,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 22025.4,
+    "search_nodes_explored": 391059,
+    "backtrack_count": 63714,
+    "constraint_propagation_strength": 0.84
+  },
+  {
+    "problem_id": "csp_problem_060",
+    "num_variables": 10,
+    "num_constraints": 18,
+    "constraint_tightness": 0.2,
+    "is_satisfiable": true,
+    "solution_count": 5,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 4223.0,
+    "search_nodes_explored": 385104,
+    "backtrack_count": 65135,
+    "constraint_propagation_strength": 0.84
+  },
+  {
+    "problem_id": "csp_problem_061",
+    "num_variables": 4,
+    "num_constraints": 4,
+    "constraint_tightness": 0.25,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 15250.2,
+    "search_nodes_explored": 996917,
+    "backtrack_count": 6925,
+    "constraint_propagation_strength": 0.6
+  },
+  {
+    "problem_id": "csp_problem_062",
+    "num_variables": 6,
+    "num_constraints": 8,
+    "constraint_tightness": 0.94,
+    "is_satisfiable": true,
+    "solution_count": 16,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 4437.2,
+    "search_nodes_explored": 928591,
+    "backtrack_count": 36699,
+    "constraint_propagation_strength": 0.3
+  },
+  {
+    "problem_id": "csp_problem_063",
+    "num_variables": 12,
+    "num_constraints": 22,
+    "constraint_tightness": 0.34,
+    "is_satisfiable": true,
+    "solution_count": 17,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 451.4,
+    "search_nodes_explored": 440171,
+    "backtrack_count": 9501,
+    "constraint_propagation_strength": 0.55
+  },
+  {
+    "problem_id": "csp_problem_064",
+    "num_variables": 9,
+    "num_constraints": 9,
+    "constraint_tightness": 0.56,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different",
+      "logical"
+    ],
+    "solve_time_ms": 7904.2,
+    "search_nodes_explored": 389962,
+    "backtrack_count": 134,
+    "constraint_propagation_strength": 0.7
+  },
+  {
+    "problem_id": "csp_problem_065",
+    "num_variables": 5,
+    "num_constraints": 10,
+    "constraint_tightness": 0.26,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different",
+      "relational"
+    ],
+    "solve_time_ms": 27002.8,
+    "search_nodes_explored": 780102,
+    "backtrack_count": 47543,
+    "constraint_propagation_strength": 0.45
+  },
+  {
+    "problem_id": "csp_problem_066",
+    "num_variables": 11,
+    "num_constraints": 11,
+    "constraint_tightness": 0.82,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 5820.7,
+    "search_nodes_explored": 74423,
+    "backtrack_count": 56385,
+    "constraint_propagation_strength": 0.69
+  },
+  {
+    "problem_id": "csp_problem_067",
+    "num_variables": 4,
+    "num_constraints": 7,
+    "constraint_tightness": 0.88,
+    "is_satisfiable": true,
+    "solution_count": 9,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 2809.3,
+    "search_nodes_explored": 343224,
+    "backtrack_count": 91635,
+    "constraint_propagation_strength": 0.49
+  },
+  {
+    "problem_id": "csp_problem_068",
+    "num_variables": 6,
+    "num_constraints": 12,
+    "constraint_tightness": 0.63,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic",
+      "logical"
+    ],
+    "solve_time_ms": 13615.3,
+    "search_nodes_explored": 624189,
+    "backtrack_count": 33697,
+    "constraint_propagation_strength": 0.48
+  },
+  {
+    "problem_id": "csp_problem_069",
+    "num_variables": 5,
+    "num_constraints": 8,
+    "constraint_tightness": 0.27,
+    "is_satisfiable": true,
+    "solution_count": 24,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 4024.1,
+    "search_nodes_explored": 850428,
+    "backtrack_count": 70571,
+    "constraint_propagation_strength": 0.35
+  },
+  {
+    "problem_id": "csp_problem_070",
+    "num_variables": 5,
+    "num_constraints": 5,
+    "constraint_tightness": 0.39,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 24367.1,
+    "search_nodes_explored": 696341,
+    "backtrack_count": 80055,
+    "constraint_propagation_strength": 0.56
+  },
+  {
+    "problem_id": "csp_problem_071",
+    "num_variables": 5,
+    "num_constraints": 8,
+    "constraint_tightness": 0.36,
+    "is_satisfiable": true,
+    "solution_count": 10,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 2620.6,
+    "search_nodes_explored": 924219,
+    "backtrack_count": 31713,
+    "constraint_propagation_strength": 0.52
+  },
+  {
+    "problem_id": "csp_problem_072",
+    "num_variables": 10,
+    "num_constraints": 18,
+    "constraint_tightness": 0.25,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "all_different",
+      "arithmetic"
+    ],
+    "solve_time_ms": 16195.1,
+    "search_nodes_explored": 616962,
+    "backtrack_count": 71821,
+    "constraint_propagation_strength": 0.44
+  },
+  {
+    "problem_id": "csp_problem_073",
+    "num_variables": 8,
+    "num_constraints": 12,
+    "constraint_tightness": 0.9,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 29191.8,
+    "search_nodes_explored": 333462,
+    "backtrack_count": 29864,
+    "constraint_propagation_strength": 0.55
+  },
+  {
+    "problem_id": "csp_problem_074",
+    "num_variables": 8,
+    "num_constraints": 14,
+    "constraint_tightness": 0.89,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 13349.8,
+    "search_nodes_explored": 467257,
+    "backtrack_count": 58239,
+    "constraint_propagation_strength": 0.9
+  },
+  {
+    "problem_id": "csp_problem_075",
+    "num_variables": 10,
+    "num_constraints": 15,
+    "constraint_tightness": 0.54,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "arithmetic"
+    ],
+    "solve_time_ms": 29023.0,
+    "search_nodes_explored": 167301,
+    "backtrack_count": 26999,
+    "constraint_propagation_strength": 0.67
+  },
+  {
+    "problem_id": "csp_problem_076",
+    "num_variables": 4,
+    "num_constraints": 8,
+    "constraint_tightness": 0.23,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "logical"
+    ],
+    "solve_time_ms": 17334.6,
+    "search_nodes_explored": 733932,
+    "backtrack_count": 40563,
+    "constraint_propagation_strength": 0.77
+  },
+  {
+    "problem_id": "csp_problem_077",
+    "num_variables": 5,
+    "num_constraints": 6,
+    "constraint_tightness": 0.91,
+    "is_satisfiable": true,
+    "solution_count": 4,
+    "variable_types": "binary",
+    "constraint_types": [
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 3005.5,
+    "search_nodes_explored": 720134,
+    "backtrack_count": 2503,
+    "constraint_propagation_strength": 0.39
+  },
+  {
+    "problem_id": "csp_problem_078",
+    "num_variables": 11,
+    "num_constraints": 21,
+    "constraint_tightness": 0.49,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "all_different",
+      "relational"
+    ],
+    "solve_time_ms": 15153.1,
+    "search_nodes_explored": 651247,
+    "backtrack_count": 48621,
+    "constraint_propagation_strength": 0.9
+  },
+  {
+    "problem_id": "csp_problem_079",
+    "num_variables": 8,
+    "num_constraints": 9,
+    "constraint_tightness": 0.33,
+    "is_satisfiable": true,
+    "solution_count": 22,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 912.0,
+    "search_nodes_explored": 944989,
+    "backtrack_count": 41123,
+    "constraint_propagation_strength": 0.81
+  },
+  {
+    "problem_id": "csp_problem_080",
+    "num_variables": 9,
+    "num_constraints": 9,
+    "constraint_tightness": 0.21,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 7774.8,
+    "search_nodes_explored": 225123,
+    "backtrack_count": 94302,
+    "constraint_propagation_strength": 0.9
+  },
+  {
+    "problem_id": "csp_problem_081",
+    "num_variables": 9,
+    "num_constraints": 18,
+    "constraint_tightness": 0.39,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "relational",
+      "all_different",
+      "arithmetic"
+    ],
+    "solve_time_ms": 12063.0,
+    "search_nodes_explored": 875402,
+    "backtrack_count": 64528,
+    "constraint_propagation_strength": 0.36
+  },
+  {
+    "problem_id": "csp_problem_082",
+    "num_variables": 7,
+    "num_constraints": 9,
+    "constraint_tightness": 0.65,
+    "is_satisfiable": true,
+    "solution_count": 15,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational",
+      "logical"
+    ],
+    "solve_time_ms": 141.2,
+    "search_nodes_explored": 241901,
+    "backtrack_count": 87349,
+    "constraint_propagation_strength": 0.79
+  },
+  {
+    "problem_id": "csp_problem_083",
+    "num_variables": 4,
+    "num_constraints": 7,
+    "constraint_tightness": 0.92,
+    "is_satisfiable": true,
+    "solution_count": 10,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 3864.5,
+    "search_nodes_explored": 12897,
+    "backtrack_count": 26642,
+    "constraint_propagation_strength": 0.75
+  },
+  {
+    "problem_id": "csp_problem_084",
+    "num_variables": 4,
+    "num_constraints": 6,
+    "constraint_tightness": 0.29,
+    "is_satisfiable": true,
+    "solution_count": 12,
+    "variable_types": "binary",
+    "constraint_types": [
+      "logical"
+    ],
+    "solve_time_ms": 229.0,
+    "search_nodes_explored": 641382,
+    "backtrack_count": 91583,
+    "constraint_propagation_strength": 0.93
+  },
+  {
+    "problem_id": "csp_problem_085",
+    "num_variables": 5,
+    "num_constraints": 9,
+    "constraint_tightness": 0.67,
+    "is_satisfiable": true,
+    "solution_count": 10,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 4402.6,
+    "search_nodes_explored": 646651,
+    "backtrack_count": 22840,
+    "constraint_propagation_strength": 0.92
+  },
+  {
+    "problem_id": "csp_problem_086",
+    "num_variables": 7,
+    "num_constraints": 12,
+    "constraint_tightness": 0.63,
+    "is_satisfiable": true,
+    "solution_count": 22,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 1940.2,
+    "search_nodes_explored": 34973,
+    "backtrack_count": 7775,
+    "constraint_propagation_strength": 0.56
+  },
+  {
+    "problem_id": "csp_problem_087",
+    "num_variables": 4,
+    "num_constraints": 4,
+    "constraint_tightness": 0.63,
+    "is_satisfiable": true,
+    "solution_count": 13,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 2734.1,
+    "search_nodes_explored": 752064,
+    "backtrack_count": 57571,
+    "constraint_propagation_strength": 0.61
+  },
+  {
+    "problem_id": "csp_problem_088",
+    "num_variables": 7,
+    "num_constraints": 14,
+    "constraint_tightness": 0.4,
+    "is_satisfiable": true,
+    "solution_count": 17,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 3311.4,
+    "search_nodes_explored": 598077,
+    "backtrack_count": 37876,
+    "constraint_propagation_strength": 0.5
+  },
+  {
+    "problem_id": "csp_problem_089",
+    "num_variables": 9,
+    "num_constraints": 12,
+    "constraint_tightness": 0.2,
+    "is_satisfiable": true,
+    "solution_count": 1,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 1671.5,
+    "search_nodes_explored": 8540,
+    "backtrack_count": 28569,
+    "constraint_propagation_strength": 0.4
+  },
+  {
+    "problem_id": "csp_problem_090",
+    "num_variables": 4,
+    "num_constraints": 4,
+    "constraint_tightness": 0.36,
+    "is_satisfiable": true,
+    "solution_count": 16,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "relational",
+      "all_different"
+    ],
+    "solve_time_ms": 4494.3,
+    "search_nodes_explored": 192665,
+    "backtrack_count": 37469,
+    "constraint_propagation_strength": 0.37
+  },
+  {
+    "problem_id": "csp_problem_091",
+    "num_variables": 6,
+    "num_constraints": 10,
+    "constraint_tightness": 0.67,
+    "is_satisfiable": true,
+    "solution_count": 2,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "all_different",
+      "relational"
+    ],
+    "solve_time_ms": 1539.3,
+    "search_nodes_explored": 897693,
+    "backtrack_count": 12484,
+    "constraint_propagation_strength": 0.35
+  },
+  {
+    "problem_id": "csp_problem_092",
+    "num_variables": 4,
+    "num_constraints": 8,
+    "constraint_tightness": 0.23,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "arithmetic",
+      "logical"
+    ],
+    "solve_time_ms": 5140.5,
+    "search_nodes_explored": 801532,
+    "backtrack_count": 70911,
+    "constraint_propagation_strength": 0.66
+  },
+  {
+    "problem_id": "csp_problem_093",
+    "num_variables": 8,
+    "num_constraints": 11,
+    "constraint_tightness": 0.31,
+    "is_satisfiable": true,
+    "solution_count": 1,
+    "variable_types": "binary",
+    "constraint_types": [
+      "logical"
+    ],
+    "solve_time_ms": 1963.5,
+    "search_nodes_explored": 230728,
+    "backtrack_count": 17836,
+    "constraint_propagation_strength": 0.7
+  },
+  {
+    "problem_id": "csp_problem_094",
+    "num_variables": 9,
+    "num_constraints": 16,
+    "constraint_tightness": 0.77,
+    "is_satisfiable": true,
+    "solution_count": 11,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "logical",
+      "arithmetic",
+      "all_different"
+    ],
+    "solve_time_ms": 439.5,
+    "search_nodes_explored": 622345,
+    "backtrack_count": 96593,
+    "constraint_propagation_strength": 0.69
+  },
+  {
+    "problem_id": "csp_problem_095",
+    "num_variables": 6,
+    "num_constraints": 9,
+    "constraint_tightness": 0.37,
+    "is_satisfiable": true,
+    "solution_count": 2,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic",
+      "all_different"
+    ],
+    "solve_time_ms": 4423.8,
+    "search_nodes_explored": 148437,
+    "backtrack_count": 59975,
+    "constraint_propagation_strength": 0.54
+  },
+  {
+    "problem_id": "csp_problem_096",
+    "num_variables": 5,
+    "num_constraints": 7,
+    "constraint_tightness": 0.94,
+    "is_satisfiable": true,
+    "solution_count": 15,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic",
+      "all_different",
+      "logical"
+    ],
+    "solve_time_ms": 573.6,
+    "search_nodes_explored": 840169,
+    "backtrack_count": 45121,
+    "constraint_propagation_strength": 0.85
+  },
+  {
+    "problem_id": "csp_problem_097",
+    "num_variables": 12,
+    "num_constraints": 12,
+    "constraint_tightness": 0.34,
+    "is_satisfiable": true,
+    "solution_count": 6,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 3235.5,
+    "search_nodes_explored": 637628,
+    "backtrack_count": 95100,
+    "constraint_propagation_strength": 0.73
+  },
+  {
+    "problem_id": "csp_problem_098",
+    "num_variables": 12,
+    "num_constraints": 24,
+    "constraint_tightness": 0.59,
+    "is_satisfiable": true,
+    "solution_count": 4,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "relational",
+      "arithmetic"
+    ],
+    "solve_time_ms": 2828.2,
+    "search_nodes_explored": 454903,
+    "backtrack_count": 13948,
+    "constraint_propagation_strength": 0.8
+  },
+  {
+    "problem_id": "csp_problem_099",
+    "num_variables": 7,
+    "num_constraints": 12,
+    "constraint_tightness": 0.61,
+    "is_satisfiable": true,
+    "solution_count": 11,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational",
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 3451.6,
+    "search_nodes_explored": 493397,
+    "backtrack_count": 21951,
+    "constraint_propagation_strength": 0.76
+  },
+  {
+    "problem_id": "csp_problem_100",
+    "num_variables": 12,
+    "num_constraints": 20,
+    "constraint_tightness": 0.73,
+    "is_satisfiable": true,
+    "solution_count": 2,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical"
+    ],
+    "solve_time_ms": 2675.4,
+    "search_nodes_explored": 847659,
+    "backtrack_count": 91667,
+    "constraint_propagation_strength": 0.69
+  },
+  {
+    "problem_id": "csp_problem_101",
+    "num_variables": 12,
+    "num_constraints": 18,
+    "constraint_tightness": 0.91,
+    "is_satisfiable": true,
+    "solution_count": 20,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "logical",
+      "all_different",
+      "arithmetic"
+    ],
+    "solve_time_ms": 1659.2,
+    "search_nodes_explored": 925015,
+    "backtrack_count": 40762,
+    "constraint_propagation_strength": 0.86
+  },
+  {
+    "problem_id": "csp_problem_102",
+    "num_variables": 12,
+    "num_constraints": 14,
+    "constraint_tightness": 0.74,
+    "is_satisfiable": true,
+    "solution_count": 6,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 270.8,
+    "search_nodes_explored": 578074,
+    "backtrack_count": 28016,
+    "constraint_propagation_strength": 0.7
+  },
+  {
+    "problem_id": "csp_problem_103",
+    "num_variables": 7,
+    "num_constraints": 9,
+    "constraint_tightness": 0.91,
+    "is_satisfiable": true,
+    "solution_count": 22,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different",
+      "arithmetic"
+    ],
+    "solve_time_ms": 1394.4,
+    "search_nodes_explored": 292402,
+    "backtrack_count": 85830,
+    "constraint_propagation_strength": 0.44
+  },
+  {
+    "problem_id": "csp_problem_104",
+    "num_variables": 12,
+    "num_constraints": 23,
+    "constraint_tightness": 0.25,
+    "is_satisfiable": true,
+    "solution_count": 4,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic",
+      "relational",
+      "all_different"
+    ],
+    "solve_time_ms": 3366.0,
+    "search_nodes_explored": 771557,
+    "backtrack_count": 82221,
+    "constraint_propagation_strength": 0.78
+  },
+  {
+    "problem_id": "csp_problem_105",
+    "num_variables": 7,
+    "num_constraints": 7,
+    "constraint_tightness": 0.9,
+    "is_satisfiable": true,
+    "solution_count": 9,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 4262.0,
+    "search_nodes_explored": 137027,
+    "backtrack_count": 93970,
+    "constraint_propagation_strength": 0.59
+  },
+  {
+    "problem_id": "csp_problem_106",
+    "num_variables": 6,
+    "num_constraints": 11,
+    "constraint_tightness": 0.38,
+    "is_satisfiable": true,
+    "solution_count": 4,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 4492.7,
+    "search_nodes_explored": 796288,
+    "backtrack_count": 17123,
+    "constraint_propagation_strength": 0.63
+  },
+  {
+    "problem_id": "csp_problem_107",
+    "num_variables": 4,
+    "num_constraints": 7,
+    "constraint_tightness": 0.5,
+    "is_satisfiable": true,
+    "solution_count": 9,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different",
+      "arithmetic",
+      "logical"
+    ],
+    "solve_time_ms": 4674.6,
+    "search_nodes_explored": 461442,
+    "backtrack_count": 59889,
+    "constraint_propagation_strength": 0.6
+  },
+  {
+    "problem_id": "csp_problem_108",
+    "num_variables": 5,
+    "num_constraints": 9,
+    "constraint_tightness": 0.37,
+    "is_satisfiable": true,
+    "solution_count": 18,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different",
+      "relational",
+      "logical"
+    ],
+    "solve_time_ms": 4953.4,
+    "search_nodes_explored": 94114,
+    "backtrack_count": 54488,
+    "constraint_propagation_strength": 0.74
+  },
+  {
+    "problem_id": "csp_problem_109",
+    "num_variables": 5,
+    "num_constraints": 8,
+    "constraint_tightness": 0.42,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 19551.0,
+    "search_nodes_explored": 556774,
+    "backtrack_count": 28595,
+    "constraint_propagation_strength": 0.38
+  },
+  {
+    "problem_id": "csp_problem_110",
+    "num_variables": 8,
+    "num_constraints": 11,
+    "constraint_tightness": 0.83,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "relational",
+      "all_different",
+      "arithmetic"
+    ],
+    "solve_time_ms": 14797.1,
+    "search_nodes_explored": 158262,
+    "backtrack_count": 74381,
+    "constraint_propagation_strength": 0.35
+  },
+  {
+    "problem_id": "csp_problem_111",
+    "num_variables": 5,
+    "num_constraints": 8,
+    "constraint_tightness": 0.57,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 15146.6,
+    "search_nodes_explored": 927878,
+    "backtrack_count": 48309,
+    "constraint_propagation_strength": 0.93
+  },
+  {
+    "problem_id": "csp_problem_112",
+    "num_variables": 10,
+    "num_constraints": 17,
+    "constraint_tightness": 0.49,
+    "is_satisfiable": true,
+    "solution_count": 2,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "all_different"
+    ],
+    "solve_time_ms": 2852.1,
+    "search_nodes_explored": 843345,
+    "backtrack_count": 51605,
+    "constraint_propagation_strength": 0.54
+  },
+  {
+    "problem_id": "csp_problem_113",
+    "num_variables": 8,
+    "num_constraints": 12,
+    "constraint_tightness": 0.69,
+    "is_satisfiable": true,
+    "solution_count": 10,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "all_different"
+    ],
+    "solve_time_ms": 3424.6,
+    "search_nodes_explored": 634131,
+    "backtrack_count": 24715,
+    "constraint_propagation_strength": 0.77
+  },
+  {
+    "problem_id": "csp_problem_114",
+    "num_variables": 9,
+    "num_constraints": 9,
+    "constraint_tightness": 0.69,
+    "is_satisfiable": true,
+    "solution_count": 10,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical"
+    ],
+    "solve_time_ms": 949.7,
+    "search_nodes_explored": 887729,
+    "backtrack_count": 22143,
+    "constraint_propagation_strength": 0.55
+  },
+  {
+    "problem_id": "csp_problem_115",
+    "num_variables": 5,
+    "num_constraints": 5,
+    "constraint_tightness": 0.93,
+    "is_satisfiable": true,
+    "solution_count": 10,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical"
+    ],
+    "solve_time_ms": 3327.7,
+    "search_nodes_explored": 964407,
+    "backtrack_count": 96841,
+    "constraint_propagation_strength": 0.52
+  },
+  {
+    "problem_id": "csp_problem_116",
+    "num_variables": 9,
+    "num_constraints": 13,
+    "constraint_tightness": 0.31,
+    "is_satisfiable": true,
+    "solution_count": 22,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different",
+      "relational",
+      "arithmetic"
+    ],
+    "solve_time_ms": 4745.8,
+    "search_nodes_explored": 623078,
+    "backtrack_count": 90078,
+    "constraint_propagation_strength": 0.7
+  },
+  {
+    "problem_id": "csp_problem_117",
+    "num_variables": 10,
+    "num_constraints": 12,
+    "constraint_tightness": 0.68,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different",
+      "relational"
+    ],
+    "solve_time_ms": 20019.6,
+    "search_nodes_explored": 715961,
+    "backtrack_count": 49842,
+    "constraint_propagation_strength": 0.47
+  },
+  {
+    "problem_id": "csp_problem_118",
+    "num_variables": 9,
+    "num_constraints": 12,
+    "constraint_tightness": 0.74,
+    "is_satisfiable": true,
+    "solution_count": 5,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic",
+      "logical"
+    ],
+    "solve_time_ms": 3333.9,
+    "search_nodes_explored": 382484,
+    "backtrack_count": 69681,
+    "constraint_propagation_strength": 0.45
+  },
+  {
+    "problem_id": "csp_problem_119",
+    "num_variables": 7,
+    "num_constraints": 7,
+    "constraint_tightness": 0.38,
+    "is_satisfiable": true,
+    "solution_count": 23,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational",
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 2028.9,
+    "search_nodes_explored": 392122,
+    "backtrack_count": 94210,
+    "constraint_propagation_strength": 0.47
+  },
+  {
+    "problem_id": "csp_problem_120",
+    "num_variables": 10,
+    "num_constraints": 19,
+    "constraint_tightness": 0.71,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 19670.7,
+    "search_nodes_explored": 938485,
+    "backtrack_count": 94444,
+    "constraint_propagation_strength": 0.82
+  },
+  {
+    "problem_id": "csp_problem_121",
+    "num_variables": 9,
+    "num_constraints": 12,
+    "constraint_tightness": 0.93,
+    "is_satisfiable": true,
+    "solution_count": 12,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "arithmetic"
+    ],
+    "solve_time_ms": 1965.7,
+    "search_nodes_explored": 976526,
+    "backtrack_count": 95437,
+    "constraint_propagation_strength": 0.69
+  },
+  {
+    "problem_id": "csp_problem_122",
+    "num_variables": 5,
+    "num_constraints": 8,
+    "constraint_tightness": 0.88,
+    "is_satisfiable": true,
+    "solution_count": 7,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 1716.9,
+    "search_nodes_explored": 388009,
+    "backtrack_count": 2900,
+    "constraint_propagation_strength": 0.65
+  },
+  {
+    "problem_id": "csp_problem_123",
+    "num_variables": 9,
+    "num_constraints": 18,
+    "constraint_tightness": 0.89,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "arithmetic",
+      "logical"
+    ],
+    "solve_time_ms": 24010.4,
+    "search_nodes_explored": 624993,
+    "backtrack_count": 18690,
+    "constraint_propagation_strength": 0.51
+  },
+  {
+    "problem_id": "csp_problem_124",
+    "num_variables": 10,
+    "num_constraints": 16,
+    "constraint_tightness": 0.43,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 26336.2,
+    "search_nodes_explored": 251264,
+    "backtrack_count": 1775,
+    "constraint_propagation_strength": 0.59
+  },
+  {
+    "problem_id": "csp_problem_125",
+    "num_variables": 6,
+    "num_constraints": 7,
+    "constraint_tightness": 0.48,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different",
+      "arithmetic",
+      "logical"
+    ],
+    "solve_time_ms": 14620.1,
+    "search_nodes_explored": 978552,
+    "backtrack_count": 37475,
+    "constraint_propagation_strength": 0.33
+  },
+  {
+    "problem_id": "csp_problem_126",
+    "num_variables": 8,
+    "num_constraints": 16,
+    "constraint_tightness": 0.35,
+    "is_satisfiable": true,
+    "solution_count": 19,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different",
+      "arithmetic"
+    ],
+    "solve_time_ms": 3884.0,
+    "search_nodes_explored": 929275,
+    "backtrack_count": 40494,
+    "constraint_propagation_strength": 0.44
+  },
+  {
+    "problem_id": "csp_problem_127",
+    "num_variables": 11,
+    "num_constraints": 20,
+    "constraint_tightness": 0.51,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "all_different"
+    ],
+    "solve_time_ms": 29026.3,
+    "search_nodes_explored": 713833,
+    "backtrack_count": 2368,
+    "constraint_propagation_strength": 0.32
+  },
+  {
+    "problem_id": "csp_problem_128",
+    "num_variables": 5,
+    "num_constraints": 8,
+    "constraint_tightness": 0.82,
+    "is_satisfiable": true,
+    "solution_count": 17,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 397.9,
+    "search_nodes_explored": 765444,
+    "backtrack_count": 71956,
+    "constraint_propagation_strength": 0.59
+  },
+  {
+    "problem_id": "csp_problem_129",
+    "num_variables": 12,
+    "num_constraints": 16,
+    "constraint_tightness": 0.44,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "relational",
+      "logical"
+    ],
+    "solve_time_ms": 27406.5,
+    "search_nodes_explored": 454076,
+    "backtrack_count": 66255,
+    "constraint_propagation_strength": 0.82
+  },
+  {
+    "problem_id": "csp_problem_130",
+    "num_variables": 11,
+    "num_constraints": 11,
+    "constraint_tightness": 0.57,
+    "is_satisfiable": true,
+    "solution_count": 4,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 3457.8,
+    "search_nodes_explored": 430983,
+    "backtrack_count": 44752,
+    "constraint_propagation_strength": 0.87
+  },
+  {
+    "problem_id": "csp_problem_131",
+    "num_variables": 7,
+    "num_constraints": 14,
+    "constraint_tightness": 0.55,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "logical",
+      "arithmetic",
+      "relational"
+    ],
+    "solve_time_ms": 15168.4,
+    "search_nodes_explored": 204550,
+    "backtrack_count": 61345,
+    "constraint_propagation_strength": 0.3
+  },
+  {
+    "problem_id": "csp_problem_132",
+    "num_variables": 4,
+    "num_constraints": 4,
+    "constraint_tightness": 0.73,
+    "is_satisfiable": true,
+    "solution_count": 21,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different",
+      "logical"
+    ],
+    "solve_time_ms": 4637.9,
+    "search_nodes_explored": 385438,
+    "backtrack_count": 42661,
+    "constraint_propagation_strength": 0.72
+  },
+  {
+    "problem_id": "csp_problem_133",
+    "num_variables": 4,
+    "num_constraints": 4,
+    "constraint_tightness": 0.89,
+    "is_satisfiable": true,
+    "solution_count": 1,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "arithmetic",
+      "relational",
+      "all_different"
+    ],
+    "solve_time_ms": 329.5,
+    "search_nodes_explored": 195458,
+    "backtrack_count": 41915,
+    "constraint_propagation_strength": 0.6
+  },
+  {
+    "problem_id": "csp_problem_134",
+    "num_variables": 7,
+    "num_constraints": 8,
+    "constraint_tightness": 0.52,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "relational"
+    ],
+    "solve_time_ms": 22307.5,
+    "search_nodes_explored": 129513,
+    "backtrack_count": 28523,
+    "constraint_propagation_strength": 0.8
+  },
+  {
+    "problem_id": "csp_problem_135",
+    "num_variables": 5,
+    "num_constraints": 8,
+    "constraint_tightness": 0.88,
+    "is_satisfiable": true,
+    "solution_count": 6,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 1891.0,
+    "search_nodes_explored": 362763,
+    "backtrack_count": 46014,
+    "constraint_propagation_strength": 0.76
+  },
+  {
+    "problem_id": "csp_problem_136",
+    "num_variables": 10,
+    "num_constraints": 12,
+    "constraint_tightness": 0.22,
+    "is_satisfiable": true,
+    "solution_count": 24,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "logical"
+    ],
+    "solve_time_ms": 3920.7,
+    "search_nodes_explored": 360778,
+    "backtrack_count": 16753,
+    "constraint_propagation_strength": 0.77
+  },
+  {
+    "problem_id": "csp_problem_137",
+    "num_variables": 9,
+    "num_constraints": 12,
+    "constraint_tightness": 0.88,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 20998.4,
+    "search_nodes_explored": 808403,
+    "backtrack_count": 58024,
+    "constraint_propagation_strength": 0.45
+  },
+  {
+    "problem_id": "csp_problem_138",
+    "num_variables": 12,
+    "num_constraints": 21,
+    "constraint_tightness": 0.33,
+    "is_satisfiable": true,
+    "solution_count": 20,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical",
+      "relational"
+    ],
+    "solve_time_ms": 3467.8,
+    "search_nodes_explored": 937948,
+    "backtrack_count": 29105,
+    "constraint_propagation_strength": 0.81
+  },
+  {
+    "problem_id": "csp_problem_139",
+    "num_variables": 7,
+    "num_constraints": 13,
+    "constraint_tightness": 0.27,
+    "is_satisfiable": true,
+    "solution_count": 14,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical"
+    ],
+    "solve_time_ms": 1986.1,
+    "search_nodes_explored": 951575,
+    "backtrack_count": 6416,
+    "constraint_propagation_strength": 0.66
+  },
+  {
+    "problem_id": "csp_problem_140",
+    "num_variables": 12,
+    "num_constraints": 14,
+    "constraint_tightness": 0.66,
+    "is_satisfiable": true,
+    "solution_count": 13,
+    "variable_types": "binary",
+    "constraint_types": [
+      "arithmetic",
+      "all_different",
+      "logical"
+    ],
+    "solve_time_ms": 193.8,
+    "search_nodes_explored": 14947,
+    "backtrack_count": 64407,
+    "constraint_propagation_strength": 0.38
+  },
+  {
+    "problem_id": "csp_problem_141",
+    "num_variables": 9,
+    "num_constraints": 17,
+    "constraint_tightness": 0.87,
+    "is_satisfiable": true,
+    "solution_count": 8,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic",
+      "relational",
+      "all_different"
+    ],
+    "solve_time_ms": 4818.3,
+    "search_nodes_explored": 517042,
+    "backtrack_count": 87322,
+    "constraint_propagation_strength": 0.82
+  },
+  {
+    "problem_id": "csp_problem_142",
+    "num_variables": 8,
+    "num_constraints": 16,
+    "constraint_tightness": 0.78,
+    "is_satisfiable": true,
+    "solution_count": 9,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "relational"
+    ],
+    "solve_time_ms": 2213.6,
+    "search_nodes_explored": 275514,
+    "backtrack_count": 17173,
+    "constraint_propagation_strength": 0.39
+  },
+  {
+    "problem_id": "csp_problem_143",
+    "num_variables": 7,
+    "num_constraints": 9,
+    "constraint_tightness": 0.31,
+    "is_satisfiable": false,
+    "solution_count": 0,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different",
+      "relational",
+      "logical"
+    ],
+    "solve_time_ms": 23859.5,
+    "search_nodes_explored": 306322,
+    "backtrack_count": 33260,
+    "constraint_propagation_strength": 0.95
+  },
+  {
+    "problem_id": "csp_problem_144",
+    "num_variables": 6,
+    "num_constraints": 11,
+    "constraint_tightness": 0.94,
+    "is_satisfiable": true,
+    "solution_count": 22,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "arithmetic"
+    ],
+    "solve_time_ms": 3671.5,
+    "search_nodes_explored": 371022,
+    "backtrack_count": 53087,
+    "constraint_propagation_strength": 0.34
+  },
+  {
+    "problem_id": "csp_problem_145",
+    "num_variables": 9,
+    "num_constraints": 12,
+    "constraint_tightness": 0.69,
+    "is_satisfiable": true,
+    "solution_count": 12,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "logical"
+    ],
+    "solve_time_ms": 4322.6,
+    "search_nodes_explored": 256625,
+    "backtrack_count": 8738,
+    "constraint_propagation_strength": 0.86
+  },
+  {
+    "problem_id": "csp_problem_146",
+    "num_variables": 4,
+    "num_constraints": 6,
+    "constraint_tightness": 0.71,
+    "is_satisfiable": true,
+    "solution_count": 13,
+    "variable_types": "small_domain",
+    "constraint_types": [
+      "all_different",
+      "logical"
+    ],
+    "solve_time_ms": 32.6,
+    "search_nodes_explored": 701599,
+    "backtrack_count": 41321,
+    "constraint_propagation_strength": 0.45
+  },
+  {
+    "problem_id": "csp_problem_147",
+    "num_variables": 8,
+    "num_constraints": 9,
+    "constraint_tightness": 0.62,
+    "is_satisfiable": true,
+    "solution_count": 21,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different"
+    ],
+    "solve_time_ms": 1099.5,
+    "search_nodes_explored": 404186,
+    "backtrack_count": 22874,
+    "constraint_propagation_strength": 0.56
+  },
+  {
+    "problem_id": "csp_problem_148",
+    "num_variables": 8,
+    "num_constraints": 14,
+    "constraint_tightness": 0.63,
+    "is_satisfiable": true,
+    "solution_count": 8,
+    "variable_types": "large_domain",
+    "constraint_types": [
+      "relational",
+      "arithmetic"
+    ],
+    "solve_time_ms": 317.2,
+    "search_nodes_explored": 766082,
+    "backtrack_count": 36287,
+    "constraint_propagation_strength": 0.81
+  },
+  {
+    "problem_id": "csp_problem_149",
+    "num_variables": 9,
+    "num_constraints": 13,
+    "constraint_tightness": 0.25,
+    "is_satisfiable": true,
+    "solution_count": 19,
+    "variable_types": "binary",
+    "constraint_types": [
+      "all_different",
+      "arithmetic",
+      "logical"
+    ],
+    "solve_time_ms": 2141.2,
+    "search_nodes_explored": 755473,
+    "backtrack_count": 35083,
+    "constraint_propagation_strength": 0.35
+  }
+]
